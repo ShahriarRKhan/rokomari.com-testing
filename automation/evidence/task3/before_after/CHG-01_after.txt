@@ -1,0 +1,6 @@
+config/production_safety.py::ProductionSafetyPolicy.is_blocked_navigation()
+
+        return any(
+            path == blocked_path or path.startswith(f"{blocked_path}/")
+            for blocked_path in BLOCKED_PATHS
+        )

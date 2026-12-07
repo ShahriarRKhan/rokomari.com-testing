@@ -1,0 +1,9 @@
+tests/test_public_search.py::test_public_search_returns_or_handles_an_empty_state()
+
+    assert "Internal Server Error" not in content
+    assert "Application Error" not in content
+    assert "term=" in page.url
+    if scenario_id == "SRCH-10":
+        assert search.result_card_count() == 0
+    else:
+        assert search.result_card_count() > 0

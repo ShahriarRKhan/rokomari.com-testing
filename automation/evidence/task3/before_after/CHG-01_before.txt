@@ -1,0 +1,3 @@
+config/production_safety.py::ProductionSafetyPolicy.is_blocked_navigation()
+
+        return path in BLOCKED_PATHS

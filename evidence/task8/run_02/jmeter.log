@@ -1,0 +1,143 @@
+2026-12-07 17:39:42,841 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-12-07 17:39:42,854 INFO o.a.j.JMeter: Loading user properties from: C:\Program Files\apache-jmeter-5.6.3\bin\user.properties
+2026-12-07 17:39:42,854 INFO o.a.j.JMeter: Loading system properties from: C:\Program Files\apache-jmeter-5.6.3\bin\system.properties
+2026-12-07 17:39:42,854 INFO o.a.j.JMeter: Setting JMeter property: thread_count=1
+2026-12-07 17:39:42,854 INFO o.a.j.JMeter: Setting JMeter property: ramp_up_seconds=1
+2026-12-07 17:39:42,854 INFO o.a.j.JMeter: Setting JMeter property: duration_seconds=30
+2026-12-07 17:39:42,854 INFO o.a.j.JMeter: Setting JMeter property: loop_count=1
+2026-12-07 17:39:42,854 INFO o.a.j.JMeter: Setting JMeter property: think_time_ms=1000
+2026-12-07 17:39:42,855 INFO o.a.j.JMeter: Setting JMeter property: base_scheme=http
+2026-12-07 17:39:42,855 INFO o.a.j.JMeter: Setting JMeter property: base_host=127.0.0.1
+2026-12-07 17:39:42,855 INFO o.a.j.JMeter: Setting JMeter property: base_port=8080
+2026-12-07 17:39:42,866 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-12-07 17:39:42,866 INFO o.a.j.JMeter: Version 5.6.3
+2026-12-07 17:39:42,866 INFO o.a.j.JMeter: java.version=27
+2026-12-07 17:39:42,866 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2026-12-07 17:39:42,866 INFO o.a.j.JMeter: os.name=Windows 11
+2026-12-07 17:39:42,867 INFO o.a.j.JMeter: os.arch=amd64
+2026-12-07 17:39:42,867 INFO o.a.j.JMeter: os.version=10.0
+2026-12-07 17:39:42,867 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-12-07 17:39:42,867 INFO o.a.j.JMeter: java.awt.headless=true
+2026-12-07 17:39:42,867 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-12-07 17:39:42,867 INFO o.a.j.JMeter: Available Processors =8
+2026-12-07 17:39:42,889 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-12-07 17:39:42,889 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-12-07 17:39:42,889 INFO o.a.j.JMeter: JMeterHome=C:\Program Files\apache-jmeter-5.6.3
+2026-12-07 17:39:42,889 INFO o.a.j.JMeter: user.dir  =E:\Varsity\9th\Gen ai\lab\Rokomari.com
+2026-12-07 17:39:42,889 INFO o.a.j.JMeter: PWD       =E:\Varsity\9th\Gen ai\lab\Rokomari.com
+2026-12-07 17:39:42,890 INFO o.a.j.JMeter: IP: 192.168.0.163 Name: DCL FullName: DCL
+2026-12-07 17:39:42,914 INFO o.a.j.s.FileServer: Default base='E:\Varsity\9th\Gen ai\lab\Rokomari.com'
+2026-12-07 17:39:42,914 INFO o.a.j.s.FileServer: Set new base='E:\Varsity\9th\Gen ai\lab\Rokomari.com\tests\performance'
+2026-12-07 17:39:43,288 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-07 17:39:43,318 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-07 17:39:43,324 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-07 17:39:43,327 INFO o.a.j.s.SaveService: Loading file: tests\performance\rokomari_public_readonly_test.jmx
+2026-12-07 17:39:43,372 INFO o.a.j.p.h.c.CookieManager: Settings: Delete null: true Check: true Allow variable: true Save: false Prefix: COOKIE_
+2026-12-07 17:39:43,430 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 17:39:43,430 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 17:39:43,430 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 17:39:43,430 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-07 17:39:43,430 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-07 17:39:43,430 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-07 17:39:43,455 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-12-07 17:39:43,482 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-12-07 17:39:43,482 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-07 17:39:43,483 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-07 17:39:43,488 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-12-07 17:39:43,489 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-12-07 17:39:43,549 INFO o.a.j.r.ClassFinder: Will scan jar C:\Program Files\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-graphs-basic-2.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-12-07 17:39:43,557 INFO o.a.j.r.ClassFinder: Will scan jar C:\Program Files\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-cmn-jmeter-0.7.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-12-07 17:39:43,585 INFO o.a.j.r.ClassFinder: Will scan jar C:\Program Files\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-manager-2.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-12-07 17:39:43,630 INFO o.a.j.r.ClassFinder: Will scan jar C:\Program Files\apache-jmeter-5.6.3\lib\ext\json-lib-2.4-jdk15.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-12-07 17:39:43,644 INFO o.a.j.r.ClassFinder: Will scan jar C:\Program Files\apache-jmeter-5.6.3\lib\ext\cmdrunner-2.3.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-12-07 17:39:43,971 INFO o.a.j.JMeter: Running test (1796643583971)
+2026-12-07 17:39:43,992 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Read-Only Mock Validation Group
+2026-12-07 17:39:43,992 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group Read-Only Mock Validation Group.
+2026-12-07 17:39:43,992 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-07 17:39:43,992 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2026-12-07 17:39:43,996 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-07 17:39:43,996 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-12-07 17:39:43,999 INFO o.a.j.t.JMeterThread: Thread started: Read-Only Mock Validation Group 1-1
+2026-12-07 17:39:44,502 INFO o.a.j.t.JMeterThread: Thread finished: Read-Only Mock Validation Group 1-1
+2026-12-07 17:39:44,502 ERROR o.a.j.JMeter: Uncaught exception in thread Thread[#43,Read-Only Mock Validation Group 1-1,5,main]
+org.codehaus.groovy.GroovyBugError: BUG! exception in phase 'semantic analysis' in source unit 'Script1.groovy' Unsupported class file major version 71
+	at org.codehaus.groovy.control.CompilationUnit$ISourceUnitOperation.doPhaseOperation(CompilationUnit.java:906) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.CompilationUnit.compile(CompilationUnit.java:628) ~[groovy-3.0.20.jar:3.0.20]
+	at groovy.lang.GroovyClassLoader.doParseClass(GroovyClassLoader.java:389) ~[groovy-3.0.20.jar:3.0.20]
+	at groovy.lang.GroovyClassLoader.lambda$parseClass$3(GroovyClassLoader.java:332) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.runtime.memoize.StampedCommonCache.compute(StampedCommonCache.java:163) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.runtime.memoize.StampedCommonCache.getAndPut(StampedCommonCache.java:154) ~[groovy-3.0.20.jar:3.0.20]
+	at groovy.lang.GroovyClassLoader.parseClass(GroovyClassLoader.java:330) ~[groovy-3.0.20.jar:3.0.20]
+	at groovy.lang.GroovyClassLoader.parseClass(GroovyClassLoader.java:314) ~[groovy-3.0.20.jar:3.0.20]
+	at groovy.lang.GroovyClassLoader.parseClass(GroovyClassLoader.java:257) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.jsr223.GroovyScriptEngineImpl.getScriptClass(GroovyScriptEngineImpl.java:336) ~[groovy-jsr223-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.jsr223.GroovyScriptEngineImpl.compile(GroovyScriptEngineImpl.java:181) ~[groovy-jsr223-3.0.20.jar:3.0.20]
+	at org.apache.jmeter.util.JSR223TestElement.lambda$processFileOrScript$1(JSR223TestElement.java:225) ~[ApacheJMeter_core.jar:5.6.3]
+	at com.github.benmanes.caffeine.cache.BoundedLocalCache.lambda$doComputeIfAbsent$14(BoundedLocalCache.java:2406) ~[caffeine-2.9.3.jar:?]
+	at java.base/java.util.concurrent.ConcurrentHashMap.compute(ConcurrentHashMap.java:1943) ~[?:?]
+	at com.github.benmanes.caffeine.cache.BoundedLocalCache.doComputeIfAbsent(BoundedLocalCache.java:2404) ~[caffeine-2.9.3.jar:?]
+	at com.github.benmanes.caffeine.cache.BoundedLocalCache.computeIfAbsent(BoundedLocalCache.java:2387) ~[caffeine-2.9.3.jar:?]
+	at com.github.benmanes.caffeine.cache.LocalCache.computeIfAbsent(LocalCache.java:108) ~[caffeine-2.9.3.jar:?]
+	at com.github.benmanes.caffeine.cache.LocalManualCache.get(LocalManualCache.java:62) ~[caffeine-2.9.3.jar:?]
+	at org.apache.jmeter.util.JSR223TestElement.getCompiledScript(JSR223TestElement.java:252) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.util.JSR223TestElement.processFileOrScript(JSR223TestElement.java:223) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.modifiers.JSR223PreProcessor.process(JSR223PreProcessor.java:45) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.threads.JMeterThread.runPreProcessors(JMeterThread.java:983) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.threads.JMeterThread.executeSamplePackage(JMeterThread.java:561) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.threads.JMeterThread.processSampler(JMeterThread.java:501) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.threads.JMeterThread.run(JMeterThread.java:268) ~[ApacheJMeter_core.jar:5.6.3]
+	at java.base/java.lang.Thread.run(Thread.java:1527) [?:?]
+Caused by: java.lang.IllegalArgumentException: Unsupported class file major version 71
+	at groovyjarjarasm.asm.ClassReader.<init>(ClassReader.java:199) ~[groovy-3.0.20.jar:3.0.20]
+	at groovyjarjarasm.asm.ClassReader.<init>(ClassReader.java:180) ~[groovy-3.0.20.jar:3.0.20]
+	at groovyjarjarasm.asm.ClassReader.<init>(ClassReader.java:166) ~[groovy-3.0.20.jar:3.0.20]
+	at groovyjarjarasm.asm.ClassReader.<init>(ClassReader.java:287) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.decompiled.AsmDecompiler.parseClass(AsmDecompiler.java:81) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ClassNodeResolver.findDecompiled(ClassNodeResolver.java:251) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ClassNodeResolver.tryAsLoaderClassOrScript(ClassNodeResolver.java:189) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ClassNodeResolver.findClassNode(ClassNodeResolver.java:169) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ClassNodeResolver.resolveName(ClassNodeResolver.java:125) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ResolveVisitor.resolveToOuter(ResolveVisitor.java:875) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ResolveVisitor.resolve(ResolveVisitor.java:506) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ResolveVisitor.resolveFromDefaultImports(ResolveVisitor.java:667) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ResolveVisitor.resolveFromDefaultImports(ResolveVisitor.java:631) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ResolveVisitor.resolve(ResolveVisitor.java:505) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ResolveVisitor.resolve(ResolveVisitor.java:467) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ResolveVisitor.resolveOrFail(ResolveVisitor.java:337) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ResolveVisitor.resolveOrFail(ResolveVisitor.java:329) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ResolveVisitor.resolveOrFail(ResolveVisitor.java:325) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ResolveVisitor.transformConstructorCallExpression(ResolveVisitor.java:1232) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ResolveVisitor.transform(ResolveVisitor.java:906) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.ClassCodeExpressionTransformer.visitThrowStatement(ClassCodeExpressionTransformer.java:147) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.stmt.ThrowStatement.visit(ThrowStatement.java:41) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.CodeVisitorSupport.visitBlockStatement(CodeVisitorSupport.java:86) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.ClassCodeVisitorSupport.visitBlockStatement(ClassCodeVisitorSupport.java:164) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ResolveVisitor.visitBlockStatement(ResolveVisitor.java:1562) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.stmt.BlockStatement.visit(BlockStatement.java:69) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.ClassCodeExpressionTransformer.visitIfElse(ClassCodeExpressionTransformer.java:120) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.stmt.IfStatement.visit(IfStatement.java:41) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.CodeVisitorSupport.visitBlockStatement(CodeVisitorSupport.java:86) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.ClassCodeVisitorSupport.visitBlockStatement(ClassCodeVisitorSupport.java:164) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ResolveVisitor.visitBlockStatement(ResolveVisitor.java:1562) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.stmt.BlockStatement.visit(BlockStatement.java:69) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.ClassCodeExpressionTransformer.visitIfElse(ClassCodeExpressionTransformer.java:120) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.stmt.IfStatement.visit(IfStatement.java:41) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.CodeVisitorSupport.visitBlockStatement(CodeVisitorSupport.java:86) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.ClassCodeVisitorSupport.visitBlockStatement(ClassCodeVisitorSupport.java:164) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ResolveVisitor.visitBlockStatement(ResolveVisitor.java:1562) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.stmt.BlockStatement.visit(BlockStatement.java:69) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.ClassCodeVisitorSupport.visitClassCodeContainer(ClassCodeVisitorSupport.java:138) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.ClassCodeVisitorSupport.visitConstructorOrMethod(ClassCodeVisitorSupport.java:111) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.ClassCodeExpressionTransformer.visitConstructorOrMethod(ClassCodeExpressionTransformer.java:66) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ResolveVisitor.visitConstructorOrMethod(ResolveVisitor.java:293) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.ClassCodeVisitorSupport.visitMethod(ClassCodeVisitorSupport.java:106) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.ClassNode.visitMethods(ClassNode.java:1095) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.ClassNode.visitContents(ClassNode.java:1088) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.ast.ClassCodeVisitorSupport.visitClass(ClassCodeVisitorSupport.java:52) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ResolveVisitor.visitClass(ResolveVisitor.java:1479) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.ResolveVisitor.startResolving(ResolveVisitor.java:262) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.CompilationUnit.lambda$new$16(CompilationUnit.java:739) ~[groovy-3.0.20.jar:3.0.20]
+	at org.codehaus.groovy.control.CompilationUnit$ISourceUnitOperation.doPhaseOperation(CompilationUnit.java:902) ~[groovy-3.0.20.jar:3.0.20]
+	... 25 more
+2026-12-07 17:39:44,510 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-12-07 17:39:44,514 INFO o.a.j.r.Summariser: summary =      0 in 00:00:00 = ******/s Avg:     0 Min: 9223372036854775807 Max: -9223372036854775808 Err:     0 (0.00%)

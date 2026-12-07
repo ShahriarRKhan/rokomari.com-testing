@@ -1,0 +1,10 @@
+# ST421 Task 3 - Student Agree / Disagree Evaluation
+
+This phase contains an AI-drafted evaluation only. AI does not impersonate the student or invent personal decisions. Each decision and reason below requires student verification and approval.
+
+| Comment ID | AI review comment summary | Student decision | Student's reason | Evidence checked | Action taken |
+| --- | --- | --- | --- | --- | --- |
+| AI-REV-001 | The production-safety policy compares protected paths exactly instead of matching subpaths. | Partially agree | **AI-SUGGESTED — STUDENT MUST VERIFY AND APPROVE:** The exact protected routes are blocked, but subpath coverage is not demonstrated. This is an incomplete but valid partial safety concern. | `config/production_safety.py::ProductionSafetyPolicy.is_blocked_navigation()` and `tests/test_production_safety.py::test_navigation_safety` | No change until reason is approved |
+| AI-REV-002 | The parametrized public-search test accepts any page with broad body-text or length conditions. | Agree | **AI-SUGGESTED — STUDENT MUST VERIFY AND APPROVE:** The broad fallback assertion can pass for unrelated or error content, so it does not provide a strong search oracle. | `tests/test_public_search.py::test_public_search_returns_or_handles_an_empty_state()` | No change until reason is approved |
+| AI-REV-003 | The no-results step uses absent error strings plus body length instead of a verified empty-state marker. | Agree | **AI-SUGGESTED — STUDENT MUST VERIFY AND APPROVE:** The current checks do not prove a no-results state and need a real Rokomari-specific marker or zero-result evidence. | `step_definitions/search_steps.py::no_results_state()` and existing no-results screenshot/trace, if available | No change until reason is approved |
+| AI-REV-004 | Two author routes and IDs are hard-coded in `FilterPage.apply_author()`. | Agree | **AI-SUGGESTED — STUDENT MUST VERIFY AND APPROVE:** The implemented mappings are source evidence for current tests, but externalizing them would reduce live catalog maintenance risk. | `pages/filter_page.py::FilterPage.apply_author()`, FIL-01/FIL-14 execution evidence | No change until reason is approved |

@@ -1,0 +1,25 @@
+test=tests/test_bdd_architecture.py::test_bdd_srch_10_no_results
+url=https://www.rokomari.com/search?term=zzzz-no-such-rokomari-book-xyz-2026
+title=Search Page | Rokomari.com
+outcome=failed
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+failed_response=503 https://survey.rokomari.io/js/surveys.umd.cjs

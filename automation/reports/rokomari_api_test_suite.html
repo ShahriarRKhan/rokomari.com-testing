@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Rokomari API Test Suite Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 32px; color: #222; }
+    h1 { margin-bottom: 4px; } .meta { color: #666; margin-bottom: 24px; }
+    table { border-collapse: collapse; width: 100%; margin-top: 16px; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+    th { background: #f3f3f3; } .pass { color: #17723a; font-weight: bold; }
+    .failed { color: #a61b1b; font-weight: bold; } .blocked { color: #8a5a00; font-weight: bold; }
+    .card { border: 1px solid #ddd; border-radius: 6px; padding: 16px; margin-bottom: 16px; }
+  </style>
+</head>
+<body>
+  <h1>Rokomari API Test Suite Report</h1>
+  <div class="meta">Execution date: 2026-12-07 | Target: https://www.rokomari.com | Mode: live public, read-only</div>
+
+  <div class="card">
+    <h2>Summary</h2>
+    <table>
+      <tr><th>Metric</th><th>Count</th></tr>
+      <tr><td>Designed scenarios</td><td>6</td></tr>
+      <tr><td>Passed</td><td>4</td></tr>
+      <tr><td>Failed</td><td>1</td></tr>
+      <tr><td>Blocked</td><td>1</td></tr>
+      <tr><td>Skipped</td><td>0</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Postman execution</h2>
+    <p>Collection: Rokomari Book Search API Testing</p>
+    <p>Collection UID: 60747004-8cfb6e83-2c4b-4b57-bf45-a69a884d05be</p>
+    <p>Valid keyword: حیمু / হিমু | Negative keyword: qzxvNoSuchRokomariBook_84721</p>
+  </div>
+
+  <div class="card">
+    <h2>Scenario results</h2>
+    <table>
+      <tr><th>ID</th><th>Scenario</th><th>Evidence</th><th>Result</th></tr>
+      <tr><td>API-BS-01</td><td>Valid keyword search</td><td>Browser/Postman HTML search returned for `হিমু` with `/book/` links.</td><td class="pass">PASSED (HTML level)</td></tr>
+      <tr><td>API-BS-02</td><td>HTTP status</td><td>Valid and negative HTML requests returned HTTP 200/POSTMAN OK.</td><td class="pass">PASSED (HTML level)</td></tr>
+      <tr><td>API-BS-03</td><td>Content type</td><td>`text/html; charset=utf-8` observed.</td><td class="pass">PASSED (HTML level)</td></tr>
+      <tr><td>API-BS-04</td><td>JSON structure</td><td>Browser JSON endpoint was discovered as `searchautocomplete/v2`, but the browser test failed because the search endpoint was not observed and third-party resource 503s occurred.</td><td class="failed">FAILED / requires retest</td></tr>
+      <tr><td>API-BS-05</td><td>Returned JSON titles</td><td>Previous browser network capture showed `modelSearches[].label`, but direct browser validation did not complete; no title pass is claimed.</td><td class="blocked">BLOCKED</td></tr>
+      <tr><td>API-BS-06</td><td>No-results behavior</td><td>`qzxvNoSuchRokomariBook_84721` produced 0 rendered `/book/` cards in pytest.</td><td class="pass">PASSED (HTML/DOM level)</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>JSON endpoint investigation</h2>
+    <p><strong>Verified JSON endpoint observed in browser network capture:</strong></p>
+    <code>https://next.rokomari.com/ecom/api/searchautocomplete/v2?term=...&amp;productSearchType=ALL&amp;fromNext=next</code>
+    <p>Method: GET | Observed content type: application/json;charset=UTF-8 | Observed valid response field: <code>modelSearches</code></p>
+    <p>Direct unauthenticated replay returned 401 <code>Invalid API Key</code>. The key must not be copied into source or evidence. The browser-observed request is credential-bound in the application context.</p>
+  </div>
+
+  <div class="card">
+    <h2>Limitations</h2>
+    <ul>
+      <li>API-BS-04 did not pass consistently because the browser run lost or blocked the JSON endpoint.</li>
+      <li>API-BS-05 remains blocked until a completed JSON payload is captured safely in the browser context.</li>
+      <li>Cookies, API keys, and sensitive headers are excluded from evidence.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Evidence</h2>
+    <ul>
+      <li>reports/api_bs_06_report.html</li>
+      <li>reports/api_bs_06_results.xml</li>
+      <li>evidence/api_bs_06_implementation/results/summary.json</li>
+      <li>evidence/api_json_scenarios/run_metadata/tests_test_public_search_py__test_api_bs_04_json_structure_and_api_bs_05_titles_from_browser_execution.json</li>
+      <li>docs/postman_book_search_api_test_report.md</li>
+    </ul>
+  </div>
+</body>
+</html>

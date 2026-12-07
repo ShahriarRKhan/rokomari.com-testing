@@ -1,0 +1,20 @@
+{
+  "timestamp_utc": "2026-12-06T04:58:29.035254+00:00",
+  "run_id": "run_20261206T045828Z",
+  "target": "https://www.rokomari.com",
+  "target_mode": "live-public-non-state-changing",
+  "source_scenarios": 46,
+  "passed": 9,
+  "failed": 0,
+  "skipped": 0,
+  "errors": 0,
+  "deselected": 0,
+  "total_collected": 9,
+  "duration_seconds": 0.847,
+  "environment": {
+    "headless": true,
+    "base_url": "https://www.rokomari.com"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.8"
+}

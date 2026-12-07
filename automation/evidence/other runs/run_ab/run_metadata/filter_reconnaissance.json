@@ -1,0 +1,1907 @@
+{
+  "url": "https://www.rokomari.com/book",
+  "checkbox_count": 278,
+  "radio_count": 6,
+  "labels": [
+    {
+      "text": "Best Seller",
+      "for": "sort0",
+      "visible": true
+    },
+    {
+      "text": "New Released",
+      "for": "sort1",
+      "visible": true
+    },
+    {
+      "text": "Price - Low to High",
+      "for": "sort2",
+      "visible": true
+    },
+    {
+      "text": "Price - High to Low",
+      "for": "sort3",
+      "visible": true
+    },
+    {
+      "text": "Discount - High to Low",
+      "for": "sort4",
+      "visible": true
+    },
+    {
+      "text": "Discount - Low to High",
+      "for": "sort5",
+      "visible": true
+    },
+    {
+      "text": "In Stock",
+      "for": "stockOptionForDesk",
+      "visible": true
+    },
+    {
+      "text": "eBook",
+      "for": "ebookOptionForDesk",
+      "visible": true
+    },
+    {
+      "text": "ওয়ান্ডার হাউজ বুকস",
+      "for": "authorIds75746",
+      "visible": true
+    },
+    {
+      "text": "আগাথা ক্রিস্টি",
+      "for": "authorIds14131",
+      "visible": true
+    },
+    {
+      "text": "আহসান হাবীব (কার্টুনিস্ট)",
+      "for": "authorIds127",
+      "visible": true
+    },
+    {
+      "text": "অক্ষরপত্র প্রকাশনী",
+      "for": "authorIds116283",
+      "visible": true
+    },
+    {
+      "text": "আল মাহমুদ",
+      "for": "authorIds63",
+      "visible": true
+    },
+    {
+      "text": "আল-কাউসার প্রকাশনী",
+      "for": "authorIds30312",
+      "visible": true
+    },
+    {
+      "text": "আলী ইমাম",
+      "for": "authorIds124",
+      "visible": true
+    },
+    {
+      "text": "আমীরুল ইসলাম",
+      "for": "authorIds8514",
+      "visible": true
+    },
+    {
+      "text": "অনীশ দাস অপু",
+      "for": "authorIds5282",
+      "visible": true
+    },
+    {
+      "text": "আনিসুল হক",
+      "for": "authorIds50",
+      "visible": true
+    },
+    {
+      "text": "আনোয়ারা সৈয়দ হক",
+      "for": "authorIds6956",
+      "visible": true
+    },
+    {
+      "text": "আশিকুর রহমান টুটুল",
+      "for": "authorIds118887",
+      "visible": true
+    },
+    {
+      "text": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+      "for": "authorIds1224",
+      "visible": true
+    },
+    {
+      "text": "বেয়াট্রিক্স পটার",
+      "for": "authorIds35433",
+      "visible": true
+    },
+    {
+      "text": "বিভূতিভূষণ বন্দ্যোপাধ্যায়",
+      "for": "authorIds7245",
+      "visible": true
+    },
+    {
+      "text": "বিশ্বাস ফজলুল হক",
+      "for": "authorIds132523",
+      "visible": true
+    },
+    {
+      "text": "ব্রায়ান ট্রেসি",
+      "for": "authorIds30813",
+      "visible": true
+    },
+    {
+      "text": "বুদ্ধদেব গুহ",
+      "for": "authorIds11889",
+      "visible": true
+    },
+    {
+      "text": "চার্লস ডিকেন্স",
+      "for": "authorIds3776",
+      "visible": true
+    },
+    {
+      "text": "ডেল কার্নেগী",
+      "for": "authorIds8325",
+      "visible": true
+    },
+    {
+      "text": "ধ্রুব এষ",
+      "for": "authorIds2579",
+      "visible": true
+    },
+    {
+      "text": "দিকদর্শন প্রকাশনী",
+      "for": "authorIds23840",
+      "visible": true
+    },
+    {
+      "text": "ডিকে পাবলিশিং",
+      "for": "authorIds53497",
+      "visible": true
+    },
+    {
+      "text": "ড্রিমল্যান্ড পাবলিকেশন্স",
+      "for": "authorIds15332",
+      "visible": true
+    },
+    {
+      "text": "দারসুন",
+      "for": "authorIds77385",
+      "visible": true
+    },
+    {
+      "text": "এডগার রাইস বারোজ",
+      "for": "authorIds10350",
+      "visible": true
+    },
+    {
+      "text": "ইমাম মুহিউদ্দীন ইয়াহইয়া আন-নববী (রহ.)",
+      "for": "authorIds13123",
+      "visible": true
+    },
+    {
+      "text": "এমদাদিয়া লাইব্রেরী",
+      "for": "authorIds14243",
+      "visible": true
+    },
+    {
+      "text": "ইনিড ব্লাইটন",
+      "for": "authorIds27228",
+      "visible": true
+    },
+    {
+      "text": "ফরিদুর রেজা সাগর",
+      "for": "authorIds1442",
+      "visible": true
+    },
+    {
+      "text": "জেরোনিমো স্টিল্টন",
+      "for": "authorIds33902",
+      "visible": true
+    },
+    {
+      "text": "حكيم الامت مولانا اشرف علي تهانوي رح ( হাকীমুল উম্মত মাওলানা আশরাফ আলী থানভী রহ.)",
+      "for": "authorIds13718",
+      "visible": true
+    },
+    {
+      "text": "হার্ভার্ড বিজনেস রিভিউ",
+      "for": "authorIds18864",
+      "visible": true
+    },
+    {
+      "text": "হাসান হাফিজ",
+      "for": "authorIds30",
+      "visible": true
+    },
+    {
+      "text": "হ্যালো ফ্রেন্ডস",
+      "for": "authorIds15153",
+      "visible": true
+    },
+    {
+      "text": "হুজ্জাতুল ইসলাম ইমাম গাযযালী রহ.",
+      "for": "authorIds13317",
+      "visible": true
+    },
+    {
+      "text": "হুমায়ূন আহমেদ",
+      "for": "authorIds1",
+      "visible": true
+    },
+    {
+      "text": "ইমদাদুল হক মিলন",
+      "for": "authorIds25",
+      "visible": true
+    },
+    {
+      "text": "ইসলামিয়া কুতুবখানা",
+      "for": "authorIds27688",
+      "visible": true
+    },
+    {
+      "text": "জেমস প্যাটারসন",
+      "for": "authorIds14384",
+      "visible": true
+    },
+    {
+      "text": "জীবনানন্দ দাশ",
+      "for": "authorIds2341",
+      "visible": true
+    },
+    {
+      "text": "জুল ভার্ন",
+      "for": "authorIds5340",
+      "visible": true
+    },
+    {
+      "text": "কবীর চৌধুরী",
+      "for": "authorIds315",
+      "visible": true
+    },
+    {
+      "text": "কনক চন্দ্র হাজরা",
+      "for": "authorIds129491",
+      "visible": true
+    },
+    {
+      "text": "কওমী লাইব্রেরী",
+      "for": "authorIds87248",
+      "visible": true
+    },
+    {
+      "text": "কাজী আনোয়ার হোসেন",
+      "for": "authorIds5184",
+      "visible": true
+    },
+    {
+      "text": "কাজী নজরুল ইসলাম",
+      "for": "authorIds1247",
+      "visible": true
+    },
+    {
+      "text": "কিডস্‌ বুকস্‌",
+      "for": "authorIds42154",
+      "visible": true
+    },
+    {
+      "text": "কুতুবখানায়ে রশিদিয়া",
+      "for": "authorIds87682",
+      "visible": true
+    },
+    {
+      "text": "লেডিবার্ড",
+      "for": "authorIds15216",
+      "visible": true
+    },
+    {
+      "text": "লেকচার",
+      "for": "authorIds22578",
+      "visible": true
+    },
+    {
+      "text": "লিও তলস্তয়",
+      "for": "authorIds2386",
+      "visible": true
+    },
+    {
+      "text": "মাকতাবাতুল আযহার",
+      "for": "authorIds70675",
+      "visible": true
+    },
+    {
+      "text": "মাকতাবাতুল ফাতাহ বাংলাদেশ",
+      "for": "authorIds41831",
+      "visible": true
+    },
+    {
+      "text": "মাকতাবাতুল হিজায",
+      "for": "authorIds79707",
+      "visible": true
+    },
+    {
+      "text": "মানিক বন্দ্যোপাধ্যায়",
+      "for": "authorIds610",
+      "visible": true
+    },
+    {
+      "text": "মাওলানা তারিক জামিল",
+      "for": "authorIds11960",
+      "visible": true
+    },
+    {
+      "text": "মাওলানা যুলফিকার আহমদ নকশবন্দী",
+      "for": "authorIds13928",
+      "visible": true
+    },
+    {
+      "text": "মোশতাক আহমেদ",
+      "for": "authorIds5659",
+      "visible": true
+    },
+    {
+      "text": "মোস্তাক আহ্‌মাদ",
+      "for": "authorIds4778",
+      "visible": true
+    },
+    {
+      "text": "মুফাক্কিরে ইসলাম হযরত মাওলানা সাইয়্যিদ আবুল হাসান আলী নদভী রহ.",
+      "for": "authorIds11854",
+      "visible": true
+    },
+    {
+      "text": "মুনতাসীর মামুন",
+      "for": "authorIds6",
+      "visible": true
+    },
+    {
+      "text": "এন সি টি বি",
+      "for": "authorIds22510",
+      "visible": true
+    },
+    {
+      "text": "নির্মলেন্দু গুণ",
+      "for": "authorIds146",
+      "visible": true
+    },
+    {
+      "text": "নোরা রবার্টস্",
+      "for": "authorIds26780",
+      "visible": true
+    },
+    {
+      "text": "ওম বুকস এডিটোরিয়াল টিম",
+      "for": "authorIds62778",
+      "visible": true
+    },
+    {
+      "text": "পাঞ্জেরী সম্পাদনা পর্ষদ",
+      "for": "authorIds13895",
+      "visible": true
+    },
+    {
+      "text": "প্রফুল্ল রায়",
+      "for": "authorIds24334",
+      "visible": true
+    },
+    {
+      "text": "প্রাণ",
+      "for": "authorIds17476",
+      "visible": true
+    },
+    {
+      "text": "আর.এল. স্টাইন",
+      "for": "authorIds15218",
+      "visible": true
+    },
+    {
+      "text": "রবীন্দ্রনাথ ঠাকুর",
+      "for": "authorIds930",
+      "visible": true
+    },
+    {
+      "text": "রোয়াল্ড ডাহল",
+      "for": "authorIds2228",
+      "visible": true
+    },
+    {
+      "text": "রফিকুর রশীদ",
+      "for": "authorIds7546",
+      "visible": true
+    },
+    {
+      "text": "রজার হারগ্রিভস",
+      "for": "authorIds37855",
+      "visible": true
+    },
+    {
+      "text": "রকিব হাসান",
+      "for": "authorIds4378",
+      "visible": true
+    },
+    {
+      "text": "রাস্কিন বন্ড",
+      "for": "authorIds15419",
+      "visible": true
+    },
+    {
+      "text": "এস. এম. জাকির হুসাইন",
+      "for": "authorIds3595",
+      "visible": true
+    },
+    {
+      "text": "সমরেশ মজুমদার",
+      "for": "authorIds4195",
+      "visible": true
+    },
+    {
+      "text": "সানিয়াসনাইন খান",
+      "for": "authorIds22402",
+      "visible": true
+    },
+    {
+      "text": "সঞ্জীব চট্টোপাধ্যায়",
+      "for": "authorIds14870",
+      "visible": true
+    },
+    {
+      "text": "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "for": "authorIds6684",
+      "visible": true
+    },
+    {
+      "text": "সত্যজিৎ রায়",
+      "for": "authorIds2444",
+      "visible": true
+    },
+    {
+      "text": "সেলিনা হোসেন",
+      "for": "authorIds318",
+      "visible": true
+    },
+    {
+      "text": "সিরাজুল ইসলাম চৌধুরী",
+      "for": "authorIds316",
+      "visible": true
+    },
+    {
+      "text": "শাইখ মুহাম্মাদ সালেহ আল মুনাজ্জিদ",
+      "for": "authorIds73301",
+      "visible": true
+    },
+    {
+      "text": "(شيخ الاسلام مفتي محمد تقي عثماني) শাইখুল ইসলাম মুফতী মুহাম্মাদ তাকী উসমানী",
+      "for": "authorIds11855",
+      "visible": true
+    },
+    {
+      "text": "শামসুজ্জামান খান",
+      "for": "authorIds2800",
+      "visible": true
+    },
+    {
+      "text": "শীর্ষেন্দু মুখোপাধ্যায়",
+      "for": "authorIds2546",
+      "visible": true
+    },
+    {
+      "text": "স্যার আর্থার কোনান ডয়েল",
+      "for": "authorIds23786",
+      "visible": true
+    },
+    {
+      "text": "সৌমেন সাহা",
+      "for": "authorIds3162",
+      "visible": true
+    },
+    {
+      "text": "স্পোর্টস্ ওয়ার্ল্ড",
+      "for": "authorIds26406",
+      "visible": true
+    },
+    {
+      "text": "স্টিফেন কিং",
+      "for": "authorIds4279",
+      "visible": true
+    },
+    {
+      "text": "সুকুমার রায়",
+      "for": "authorIds2871",
+      "visible": true
+    },
+    {
+      "text": "সুমন্ত আসলাম",
+      "for": "authorIds171",
+      "visible": true
+    },
+    {
+      "text": "সুনীল গঙ্গোপাধ্যায় (নীললোহিত)",
+      "for": "authorIds846",
+      "visible": true
+    },
+    {
+      "text": "সৈয়দ শামসুল হক",
+      "for": "authorIds7054",
+      "visible": true
+    },
+    {
+      "text": "তারাশঙ্কর বন্দ্যোপাধ্যায়",
+      "for": "authorIds7692",
+      "visible": true
+    },
+    {
+      "text": "উপেন্দ্রকিশোর রায়চৌধুরী",
+      "for": "authorIds5762",
+      "visible": true
+    },
+    {
+      "text": "ডব্লিউসিবি",
+      "for": "authorIds17480",
+      "visible": true
+    },
+    {
+      "text": "উইলিয়াম শেক্সপীয়ার",
+      "for": "authorIds2562",
+      "visible": true
+    },
+    {
+      "text": "একাডেমিক",
+      "for": "categoryIds412",
+      "visible": true
+    },
+    {
+      "text": "একাডেমিক ও পরীক্ষামূলক বই — প্রসেসিং",
+      "for": "categoryIds9551",
+      "visible": true
+    },
+    {
+      "text": "কৃষি ও কৃষক",
+      "for": "categoryIds6",
+      "visible": true
+    },
+    {
+      "text": "অমর একুশে গ্রন্থমেলা",
+      "for": "categoryIds40",
+      "visible": true
+    },
+    {
+      "text": "প্রাণী ও জীবজগৎ",
+      "for": "categoryIds409",
+      "visible": true
+    },
+    {
+      "text": "كتب اللغة العربية والأردية (আরবি ও উর্দূ ভাষার বই)",
+      "for": "categoryIds1996",
+      "visible": true
+    },
+    {
+      "text": "প্রবন্ধ",
+      "for": "categoryIds42",
+      "visible": true
+    },
+    {
+      "text": "পুরস্কারপ্রাপ্ত বই",
+      "for": "categoryIds1905",
+      "visible": true
+    },
+    {
+      "text": "বাংলাদেশ",
+      "for": "categoryIds8",
+      "visible": true
+    },
+    {
+      "text": "বেস্ট সেলার বুকস",
+      "for": "categoryIds72",
+      "visible": true
+    },
+    {
+      "text": "জীবনী, স্মৃতিচারণ ও সাক্ষাৎকার",
+      "for": "categoryIds9",
+      "visible": true
+    },
+    {
+      "text": "নাটকের বই",
+      "for": "categoryIds414",
+      "visible": true
+    },
+    {
+      "text": "ব্যবসা, বিনিয়োগ ও অর্থনীতি",
+      "for": "categoryIds10",
+      "visible": true
+    },
+    {
+      "text": "শিশু-কিশোর বই",
+      "for": "categoryIds11",
+      "visible": true
+    },
+    {
+      "text": "রচনাসমগ্র/সংকলন",
+      "for": "categoryIds12",
+      "visible": true
+    },
+    {
+      "text": "কমিকস, নকশা ও ছবির গল্প",
+      "for": "categoryIds13",
+      "visible": true
+    },
+    {
+      "text": "কম্পিউটার, ইন্টারনেট, ফ্রিল্যান্সিং ও আউটসোর্সিং",
+      "for": "categoryIds14",
+      "visible": true
+    },
+    {
+      "text": "রান্নাবান্না, খাদ্য ও পুষ্টি",
+      "for": "categoryIds15",
+      "visible": true
+    },
+    {
+      "text": "ড্রয়িং, পেইন্টিং ডিজাইন ও ফটোগ্রাফি",
+      "for": "categoryIds7",
+      "visible": true
+    },
+    {
+      "text": "ভর্তি, নিয়োগ ও প্রস্তুতি পরীক্ষা",
+      "for": "categoryIds411",
+      "visible": true
+    },
+    {
+      "text": "অতিরিক্ত ছাড়ের বই!! 📚",
+      "for": "categoryIds1983",
+      "visible": true
+    },
+    {
+      "text": "পরিবার ও প্যারেন্টিং",
+      "for": "categoryIds620",
+      "visible": true
+    },
+    {
+      "text": "ফ্যাশন ও রূপচর্চা",
+      "for": "categoryIds17",
+      "visible": true
+    },
+    {
+      "text": "ফিকশন ও নন-ফিকশন বইমেলা 🎉📖",
+      "for": "categoryIds8200",
+      "visible": true
+    },
+    {
+      "text": "বিদেশি ভাষার বই",
+      "for": "categoryIds403",
+      "visible": true
+    },
+    {
+      "text": "স্বাস্থ্য, পরিচর্যা ও রোগ নিরাময়",
+      "for": "categoryIds18",
+      "visible": true
+    },
+    {
+      "text": "ইতিহাস ও ঐতিহ্য",
+      "for": "categoryIds19",
+      "visible": true
+    },
+    {
+      "text": "ব্যঙ্গ ও রম্যরচনা",
+      "for": "categoryIds20",
+      "visible": true
+    },
+    {
+      "text": "ইন স্টক বুকস",
+      "for": "categoryIds1439",
+      "visible": true
+    },
+    {
+      "text": "স্টকে থাকা বিদেশি বই",
+      "for": "categoryIds957",
+      "visible": true
+    },
+    {
+      "text": "ভাষা ও অভিধান",
+      "for": "categoryIds23",
+      "visible": true
+    },
+    {
+      "text": "আইন ও বিচার",
+      "for": "categoryIds41",
+      "visible": true
+    },
+    {
+      "text": "মুক্তিযুদ্ধ",
+      "for": "categoryIds24",
+      "visible": true
+    },
+    {
+      "text": "ম্যাগাজিন",
+      "for": "categoryIds79",
+      "visible": true
+    },
+    {
+      "text": "গণিত, বিজ্ঞান ও প্রযুক্তি",
+      "for": "categoryIds31",
+      "visible": true
+    },
+    {
+      "text": "গণমাধ্যম ও সাংবাদিকতা",
+      "for": "categoryIds22",
+      "visible": true
+    },
+    {
+      "text": "সংগীত, চলচ্চিত্র ও বিনোদন",
+      "for": "categoryIds26",
+      "visible": true
+    },
+    {
+      "text": "রহস্য, গোয়েন্দা, ভৌতিক, থ্রিলার ও অ্যাডভেঞ্চার",
+      "for": "categoryIds408",
+      "visible": true
+    },
+    {
+      "text": "পরিবেশ ও প্রকৃতি",
+      "for": "categoryIds27",
+      "visible": true
+    },
+    {
+      "text": "উপন্যাস",
+      "for": "categoryIds364",
+      "visible": true
+    },
+    {
+      "text": "অফার",
+      "for": "categoryIds3003",
+      "visible": true
+    },
+    {
+      "text": "অলিম্পিয়াড",
+      "for": "categoryIds2426",
+      "visible": true
+    },
+    {
+      "text": "বিবিধ",
+      "for": "categoryIds28",
+      "visible": true
+    },
+    {
+      "text": "দর্শন",
+      "for": "categoryIds29",
+      "visible": true
+    },
+    {
+      "text": "রাজনীতি",
+      "for": "categoryIds404",
+      "visible": true
+    },
+    {
+      "text": "প্রি অর্ডার",
+      "for": "categoryIds2103",
+      "visible": true
+    },
+    {
+      "text": "প্রসেসিং",
+      "for": "categoryIds1503",
+      "visible": true
+    },
+    {
+      "text": "প্রফেশনাল, জার্নাল ও রেফারেন্স",
+      "for": "categoryIds21",
+      "visible": true
+    },
+    {
+      "text": "ধর্মীয় বই",
+      "for": "categoryIds30",
+      "visible": true
+    },
+    {
+      "text": "ছড়া, কবিতা ও আবৃত্তি",
+      "for": "categoryIds407",
+      "visible": true
+    },
+    {
+      "text": "রকমারি কালেকশন",
+      "for": "categoryIds80",
+      "visible": true
+    },
+    {
+      "text": "রকমারি নির্বাচিত বই",
+      "for": "categoryIds265",
+      "visible": true
+    },
+    {
+      "text": "সায়েন্স ফিকশন",
+      "for": "categoryIds410",
+      "visible": true
+    },
+    {
+      "text": "আত্ম-উন্নয়ন, মোটিভেশনাল ও মেডিটেশন",
+      "for": "categoryIds32",
+      "visible": true
+    },
+    {
+      "text": "সমাজ, সভ্যতা ও সংস্কৃতি",
+      "for": "categoryIds405",
+      "visible": true
+    },
+    {
+      "text": "খেলাধুলা",
+      "for": "categoryIds34",
+      "visible": true
+    },
+    {
+      "text": "গল্প",
+      "for": "categoryIds363",
+      "visible": true
+    },
+    {
+      "text": "অনুবাদ",
+      "for": "categoryIds35",
+      "visible": true
+    },
+    {
+      "text": "ভ্রমণ ও প্রবাস",
+      "for": "categoryIds36",
+      "visible": true
+    },
+    {
+      "text": "ইউনিভার্সিটি",
+      "for": "categoryIds413",
+      "visible": true
+    },
+    {
+      "text": "পশ্চিমবঙ্গের বই",
+      "for": "categoryIds406",
+      "visible": true
+    },
+    {
+      "text": "অভিযান পাবলিশার্স (ভারত)",
+      "for": "publisherIds2505",
+      "visible": true
+    },
+    {
+      "text": "অবসর প্রকাশনা সংস্থা",
+      "for": "publisherIds117",
+      "visible": true
+    },
+    {
+      "text": "আদর্শ",
+      "for": "publisherIds91",
+      "visible": true
+    },
+    {
+      "text": "অ্যাডর্ন পাবলিকেশন",
+      "for": "publisherIds65",
+      "visible": true
+    },
+    {
+      "text": "আফসার ব্রাদার্স",
+      "for": "publisherIds14",
+      "visible": true
+    },
+    {
+      "text": "আগামী প্রকাশনী",
+      "for": "publisherIds7",
+      "visible": true
+    },
+    {
+      "text": "আনন্দ পাবলিশার্স (ভারত)",
+      "for": "publisherIds123",
+      "visible": true
+    },
+    {
+      "text": "অনন্যা",
+      "for": "publisherIds2",
+      "visible": true
+    },
+    {
+      "text": "অনিন্দ্য প্রকাশ",
+      "for": "publisherIds84",
+      "visible": true
+    },
+    {
+      "text": "অন্বেষা প্রকাশন",
+      "for": "publisherIds12",
+      "visible": true
+    },
+    {
+      "text": "অনুপম প্রকাশনী",
+      "for": "publisherIds11",
+      "visible": true
+    },
+    {
+      "text": "অন্যপ্রকাশ",
+      "for": "publisherIds1",
+      "visible": true
+    },
+    {
+      "text": "আশরাফিয়া বুক হাউস",
+      "for": "publisherIds3079",
+      "visible": true
+    },
+    {
+      "text": "বাংলা একাডেমি",
+      "for": "publisherIds8",
+      "visible": true
+    },
+    {
+      "text": "বাংলাপ্রকাশ",
+      "for": "publisherIds19",
+      "visible": true
+    },
+    {
+      "text": "বেহুলাবাংলা",
+      "for": "publisherIds4222",
+      "visible": true
+    },
+    {
+      "text": "বিদ্যাপ্রকাশ",
+      "for": "publisherIds44",
+      "visible": true
+    },
+    {
+      "text": "বিশ্বসাহিত্য কেন্দ্র",
+      "for": "publisherIds51",
+      "visible": true
+    },
+    {
+      "text": "বিশ্বসাহিত্য ভবন",
+      "for": "publisherIds42",
+      "visible": true
+    },
+    {
+      "text": "বিভাস",
+      "for": "publisherIds67",
+      "visible": true
+    },
+    {
+      "text": "ব্লুমসবারি পাবলিশিং (ভারত)",
+      "for": "publisherIds1042",
+      "visible": true
+    },
+    {
+      "text": "ক্যামব্রিজ ইউনিভার্সিটি প্রেস (ভারত)",
+      "for": "publisherIds3841",
+      "visible": true
+    },
+    {
+      "text": "চৈতন্য",
+      "for": "publisherIds2114",
+      "visible": true
+    },
+    {
+      "text": "সিআরসি প্রেস (ভারত)",
+      "for": "publisherIds1214",
+      "visible": true
+    },
+    {
+      "text": "ক্রিয়েটস্পেস ইনডিপেন্ডেন্ট পাবলিশিং প্ল্যাটফর্ম",
+      "for": "publisherIds3230",
+      "visible": true
+    },
+    {
+      "text": "দাঁড়িকমা প্রকাশনী",
+      "for": "publisherIds5838",
+      "visible": true
+    },
+    {
+      "text": "দীপ প্রকাশন (ভারত)",
+      "for": "publisherIds994",
+      "visible": true
+    },
+    {
+      "text": "দেশ পাবলিকেশনস",
+      "for": "publisherIds3273",
+      "visible": true
+    },
+    {
+      "text": "দে’জ পাবলিশিং (ভারত)",
+      "for": "publisherIds642",
+      "visible": true
+    },
+    {
+      "text": "এলজাভিয়ার (ভারত)",
+      "for": "publisherIds1261",
+      "visible": true
+    },
+    {
+      "text": "ফিঙ্গারপ্রিন্ট পাবলিশিং (ভারত)",
+      "for": "publisherIds4395",
+      "visible": true
+    },
+    {
+      "text": "গাঙচিল (ভারত)",
+      "for": "publisherIds3893",
+      "visible": true
+    },
+    {
+      "text": "গতিধারা",
+      "for": "publisherIds37",
+      "visible": true
+    },
+    {
+      "text": "জিনিয়াস পাবলিকেশন্স",
+      "for": "publisherIds157",
+      "visible": true
+    },
+    {
+      "text": "ঘাসফুল",
+      "for": "publisherIds3301",
+      "visible": true
+    },
+    {
+      "text": "গ্রন্থ কুটির",
+      "for": "publisherIds3247",
+      "visible": true
+    },
+    {
+      "text": "জ্ঞানকোষ প্রকাশনী",
+      "for": "publisherIds16",
+      "visible": true
+    },
+    {
+      "text": "হারপারকলিন্স পাবলিশার্স (ভারত)",
+      "for": "publisherIds813",
+      "visible": true
+    },
+    {
+      "text": "হিউমানা প্রেস",
+      "for": "publisherIds1238",
+      "visible": true
+    },
+    {
+      "text": "ইসলামিয়া কুতুবখানা",
+      "for": "publisherIds735",
+      "visible": true
+    },
+    {
+      "text": "ইত্যাদি গ্রন্থ প্রকাশ",
+      "for": "publisherIds62",
+      "visible": true
+    },
+    {
+      "text": "জাগৃতি প্রকাশনী",
+      "for": "publisherIds109",
+      "visible": true
+    },
+    {
+      "text": "জাইকো পাবলিশিং হাউস (ভারত)",
+      "for": "publisherIds3135",
+      "visible": true
+    },
+    {
+      "text": "জায়পি ব্রাদার্স মেডিক্যাল পাবলিশার্স (ভারত)",
+      "for": "publisherIds1240",
+      "visible": true
+    },
+    {
+      "text": "ঝিঙেফুল",
+      "for": "publisherIds181",
+      "visible": true
+    },
+    {
+      "text": "জোনাকী প্রকাশনী",
+      "for": "publisherIds72",
+      "visible": true
+    },
+    {
+      "text": "কাকলী প্রকাশনী",
+      "for": "publisherIds15",
+      "visible": true
+    },
+    {
+      "text": "কল্যাণী পাবলিশারস্",
+      "for": "publisherIds1174",
+      "visible": true
+    },
+    {
+      "text": "কথাপ্রকাশ",
+      "for": "publisherIds6",
+      "visible": true
+    },
+    {
+      "text": "কবি প্রকাশনী",
+      "for": "publisherIds475",
+      "visible": true
+    },
+    {
+      "text": "লেডিবার্ড (ভারত)",
+      "for": "publisherIds1060",
+      "visible": true
+    },
+    {
+      "text": "লেক্সিসনেক্সিস (ভারত)",
+      "for": "publisherIds3008",
+      "visible": true
+    },
+    {
+      "text": "লিপিনকট উইলিয়ামস্‌ এন্ড উইলকিন্স",
+      "for": "publisherIds1526",
+      "visible": true
+    },
+    {
+      "text": "ম্যাকগ্রা হিল এডুকেশন (ভারত)",
+      "for": "publisherIds4815",
+      "visible": true
+    },
+    {
+      "text": "ম্যাগ্রহিল (ভারত)",
+      "for": "publisherIds1555",
+      "visible": true
+    },
+    {
+      "text": "মিত্র ও ঘোষ পাবলিশার্স প্রাঃ লিঃ (ভারত)",
+      "for": "publisherIds609",
+      "visible": true
+    },
+    {
+      "text": "মিজান পাবলিশার্স",
+      "for": "publisherIds106",
+      "visible": true
+    },
+    {
+      "text": "মাওলা ব্রাদার্স",
+      "for": "publisherIds41",
+      "visible": true
+    },
+    {
+      "text": "মুক্তচিন্তা",
+      "for": "publisherIds79",
+      "visible": true
+    },
+    {
+      "text": "মুঠোবই",
+      "for": "publisherIds8531",
+      "visible": true
+    },
+    {
+      "text": "নাগরী",
+      "for": "publisherIds3354",
+      "visible": true
+    },
+    {
+      "text": "নালন্দা",
+      "for": "publisherIds112",
+      "visible": true
+    },
+    {
+      "text": "নন্দিতা প্রকাশ",
+      "for": "publisherIds124",
+      "visible": true
+    },
+    {
+      "text": "নব সাহিত্য প্রকাশনী",
+      "for": "publisherIds3944",
+      "visible": true
+    },
+    {
+      "text": "নোভা বুকস অ্যান্ড পাবলিশার্স",
+      "for": "publisherIds8716",
+      "visible": true
+    },
+    {
+      "text": "ঐতিহ্য",
+      "for": "publisherIds175",
+      "visible": true
+    },
+    {
+      "text": "ওম বুকস ইন্টারন্যাশনাল লি: (ভারত)",
+      "for": "publisherIds3406",
+      "visible": true
+    },
+    {
+      "text": "অনুপ্রাণন প্রকাশন",
+      "for": "publisherIds2650",
+      "visible": true
+    },
+    {
+      "text": "অক্সফোর্ড ইউনিভার্সিটি প্রেস (ভারত)",
+      "for": "publisherIds1188",
+      "visible": true
+    },
+    {
+      "text": "পাঞ্জেরী পাবলিকেশন্স",
+      "for": "publisherIds391",
+      "visible": true
+    },
+    {
+      "text": "পত্রভারতী (ভারত)",
+      "for": "publisherIds814",
+      "visible": true
+    },
+    {
+      "text": "পার্ল পাবলিকেশন্স",
+      "for": "publisherIds17",
+      "visible": true
+    },
+    {
+      "text": "পিয়ারসন (ভারত)",
+      "for": "publisherIds1055",
+      "visible": true
+    },
+    {
+      "text": "পিয়ারসন এডুকেশন (ভারত)",
+      "for": "publisherIds3562",
+      "visible": true
+    },
+    {
+      "text": "পেঙ্গুইন বুকস (ভারত)",
+      "for": "publisherIds976",
+      "visible": true
+    },
+    {
+      "text": "প্রতিভাস (ভারত)",
+      "for": "publisherIds3196",
+      "visible": true
+    },
+    {
+      "text": "প্রথমা প্রকাশন",
+      "for": "publisherIds38",
+      "visible": true
+    },
+    {
+      "text": "প্রতিভা প্রকাশ",
+      "for": "publisherIds170",
+      "visible": true
+    },
+    {
+      "text": "পুফিন বুকস (ভারত)",
+      "for": "publisherIds1013",
+      "visible": true
+    },
+    {
+      "text": "র‌্যামন পাবলিশার্স",
+      "for": "publisherIds25",
+      "visible": true
+    },
+    {
+      "text": "র‌্যানডম হাউজ (ভারত)",
+      "for": "publisherIds2191",
+      "visible": true
+    },
+    {
+      "text": "রোদেলা প্রকাশনী",
+      "for": "publisherIds182",
+      "visible": true
+    },
+    {
+      "text": "রুটলেজ",
+      "for": "publisherIds2830",
+      "visible": true
+    },
+    {
+      "text": "এস চাঁদ পাবলিশিং (ভারত)",
+      "for": "publisherIds12892",
+      "visible": true
+    },
+    {
+      "text": "সাহিত্যদেশ",
+      "for": "publisherIds130",
+      "visible": true
+    },
+    {
+      "text": "স্কলাসটিক (ভারত)",
+      "for": "publisherIds1071",
+      "visible": true
+    },
+    {
+      "text": "সেবা প্রকাশনী",
+      "for": "publisherIds369",
+      "visible": true
+    },
+    {
+      "text": "স্ব উদ্যোগে প্রকাশিত",
+      "for": "publisherIds12579",
+      "visible": true
+    },
+    {
+      "text": "সাহিত্য প্রকাশ",
+      "for": "publisherIds29",
+      "visible": true
+    },
+    {
+      "text": "শিখা প্রকাশনী",
+      "for": "publisherIds24",
+      "visible": true
+    },
+    {
+      "text": "শোভা প্রকাশ",
+      "for": "publisherIds50",
+      "visible": true
+    },
+    {
+      "text": "সাইমন এ্যান্ড স্কাসটার (ভারত)",
+      "for": "publisherIds1056",
+      "visible": true
+    },
+    {
+      "text": "সময় প্রকাশন",
+      "for": "publisherIds21",
+      "visible": true
+    },
+    {
+      "text": "স্প্রিংগার",
+      "for": "publisherIds1192",
+      "visible": true
+    },
+    {
+      "text": "সূচীপত্র",
+      "for": "publisherIds47",
+      "visible": true
+    },
+    {
+      "text": "তাম্রলিপি",
+      "for": "publisherIds58",
+      "visible": true
+    },
+    {
+      "text": "দি ইউনিভার্সিটি প্রেস লিমিটেড(ইউ পি এল)",
+      "for": "publisherIds606",
+      "visible": true
+    },
+    {
+      "text": "উৎস প্রকাশন",
+      "for": "publisherIds3",
+      "visible": true
+    },
+    {
+      "text": "ওয়ান্ডার হাউজ বুকস (ভারত)",
+      "for": "publisherIds8673",
+      "visible": true
+    },
+    {
+      "text": "Bidesi Prokasoni",
+      "for": "publisherIds21982",
+      "visible": true
+    },
+    {
+      "text": "আরবী",
+      "for": "languageIds3",
+      "visible": true
+    },
+    {
+      "text": "আরবী, উর্দু",
+      "for": "languageIds9",
+      "visible": true
+    },
+    {
+      "text": "বাংলা",
+      "for": "languageIds1",
+      "visible": true
+    },
+    {
+      "text": "বাংলা ও আরবী",
+      "for": "languageIds6",
+      "visible": true
+    },
+    {
+      "text": "বাংলা ও ইংরেজী",
+      "for": "languageIds5",
+      "visible": true
+    },
+    {
+      "text": "বাংলা, আরবী, উর্দু",
+      "for": "languageIds8",
+      "visible": true
+    },
+    {
+      "text": "বাংলা, ইংরেজী, আরবি",
+      "for": "languageIds14",
+      "visible": true
+    },
+    {
+      "text": "ইংরেজি",
+      "for": "languageIds2",
+      "visible": true
+    },
+    {
+      "text": "অন্যান্য ভাষা",
+      "for": "languageIds16",
+      "visible": true
+    },
+    {
+      "text": "উর্দু",
+      "for": "languageIds4",
+      "visible": true
+    }
+  ],
+  "pagination_candidates": [
+    {
+      "text": "Shop by Author\n\n1,27,587 listed authors",
+      "href": "/book/authors",
+      "aria": ""
+    },
+    {
+      "text": "Shop by Publisher\n\n10,842 listed publishers",
+      "href": "/book/publishers",
+      "aria": ""
+    },
+    {
+      "text": "eBookদ্য 48 লজ অব পাওয়ার\n\nরবার্ট গ্রীন\n\nProduct in stock\n\nTK. 360\n\nHardcopy available",
+      "href": "/book/582841/দ্য-48-লজ-অব-পাওয়ার?hasEbook=on",
+      "aria": ""
+    },
+    {
+      "text": "eBookসিক্রেটস অব জায়োনিজম : বিশ্বব্যাপী জায়োনিস্ট ষড়যন্ত্রের ভেতর-বাহির\n\nহেনরি ফোর্ড\n\n(1)\n\nProduct in stock\n\nTK. 126\n\nHardcopy available",
+      "href": "/book/235319/সিক্রেটস-অব-জায়োনিজম-বিশ্বব্যাপী-জায়োনিস্ট-ষড়যন্ত্রের-ভেতর-বাহির?hasEbook=on",
+      "aria": ""
+    },
+    {
+      "text": "eBookসেক্স এডুকেশন\n\nডা. নুসরাত জাহান দৃষ্টি\n\n(3)\n\nProduct in stock\n\nTK. 180",
+      "href": "/book/424116/সেক্স-এডুকেশন?hasEbook=on",
+      "aria": ""
+    },
+    {
+      "text": "eBookকুরআন দিয়ে নিজের চিকিৎসা করুন\n\nহাফেয মাহমুদুল হাসান মাদানী\n\n(4)\n\nProduct in stock\n\nTK. 32\n\nHardcopy available",
+      "href": "/book/233134/কুরআন-দিয়ে-নিজের-চিকিৎসা-করুন?hasEbook=on",
+      "aria": ""
+    },
+    {
+      "text": "75\n\neBookবিসিএস কম্পিউটার এন্ড আইসিটি থেরাপি\n\nবিজ্ঞানবিদ্যা টিম\n\nProduct in stock\n\nTK. 50\n\nTK. 203\n\nHardcopy available",
+      "href": "/book/471493/বিসিএস-কম্পিউটার-এন্ড-আইসিটি-থেরাপি?hasEbook=on",
+      "aria": ""
+    },
+    {
+      "text": "43\n\neBookমুখতাসার রুকইয়াহ ( সারসংক্ষেপ রুকইয়াহ শারইয়াহ )\n\nআব্দুল্লাহ আল মাহমুদ\n\n(2)\n\nProduct in stock\n\nTK. 20\n\nTK. 35\n\nHardcopy available",
+      "href": "/book/278032/মুখতাসার-রুকইয়াহ-সারসংক্ষেপ-রুকইয়াহ-শারইয়াহ-?hasEbook=on",
+      "aria": ""
+    },
+    {
+      "text": "eBookপ্রোটোকলস অব জায়োনিজম\n\nমোহাইমিন পাটোয়ারী\n\n(2)\n\nProduct in stock\n\nTK. 171\n\nHardcopy available",
+      "href": "/book/413649/প্রোটোকলস-অব-জায়োনিজম?hasEbook=on",
+      "aria": ""
+    },
+    {
+      "text": "33\n\neBookডোপামিন ডিটক্স\n\nথিবো মেরিস\n\n(4)\n\nProduct in stock\n\nTK. 60\n\nTK. 90\n\nHardcopy available",
+      "href": "/book/297110/ডোপামিন-ডিটক্স?hasEbook=on",
+      "aria": ""
+    },
+    {
+      "text": "eBookবেলা ফুরাবার আগে\n\nআরিফ আজাদ\n\n(2)\n\nProduct in stock\n\nTK. 151\n\nHardcopy available",
+      "href": "/book/340716/বেলা-ফুরাবার-আগে?hasEbook=on",
+      "aria": ""
+    },
+    {
+      "text": "eBookদ্য কেয়ারিং হাজব্যান্ড\n\nমোঃ মতিউর রহমান\n\n(2)\n\nProduct in stock\n\nTK. 113\n\nHardcopy available",
+      "href": "/book/272782/দ্য-কেয়ারিং-হাজব্যান্ড?hasEbook=on",
+      "aria": ""
+    },
+    {
+      "text": "eBookকুরআনের শব্দাবলি (লেভেল - ১)\n\nজোবায়ের আল মাহমুদ\n\n(2)\n\nProduct in stock\n\nTK. 70\n\nHardcopy available",
+      "href": "/book/246691/কুরআনের-শব্দাবলি-লেভেল-১?hasEbook=on",
+      "aria": ""
+    },
+    {
+      "text": "76\n\neBookগবেষণা ১০১\n\nআব্দুল্লাহ্-আল-জাবির\n\nProduct in stock\n\nTK. 55\n\nTK. 225\n\nHardcopy available",
+      "href": "/book/551027/গবেষণা-১০১?hasEbook=on",
+      "aria": ""
+    },
+    {
+      "text": "eBookপ্রোডাক্টিভ মুসলিম\n\nমোহাম্মদ ফারিস\n\n(2)\n\nProduct in stock\n\nTK. 126\n\nHardcopy available",
+      "href": "/book/368286/প্রোডাক্টিভ-মুসলিম?hasEbook=on",
+      "aria": ""
+    },
+    {
+      "text": "eBookবিজনেস ব্লুপ্রিন্ট\n\nমুহাম্মদ ইলিয়াস কাঞ্চন (কোচ কাঞ্চন)\n\n(3)\n\nProduct in stock\n\nTK. 243\n\nHardcopy available",
+      "href": "/book/312804/বিজনেস-ব্লুপ্রিন্ট?hasEbook=on",
+      "aria": ""
+    },
+    {
+      "text": "eBookনফসের বিরুদ্ধে লড়াই\n\nমাহমুদ বিন নূর\n\n(2)\n\nProduct in stock\n\nTK. 90\n\nHardcopy available",
+      "href": "/book/268860/নফসের-বিরুদ্ধে-লড়াই?hasEbook=on",
+      "aria": ""
+    },
+    {
+      "text": "eBookউমরাহ কীভাবে করবেন?\n\nশায়খ আহমাদুল্লাহ\n\nProduct in stock\n\nTK. 23\n\nHardcopy available",
+      "href": "/book/554696/উমরাহ-কীভাবে-করবেন?hasEbook=on",
+      "aria": ""
+    },
+    {
+      "text": "eBookইউ মাস্ট ডু বিজনেস\n\nশাইখ ড. তাওফিক চৌধুরি\n\n(7)\n\nProduct in stock\n\nTK. 27\n\nHardcopy available",
+      "href": "/book/340723/ইউ-মাস্ট-ডু-বিজনেস?hasEbook=on",
+      "aria": ""
+    },
+    {
+      "text": "51\n\nইসলামী গল্প সিরিজ-২\n\nমাওলানা মুহাম্মদ ইলিয়াছ\n\n(34)\n\nProduct in stock\n\n৳59\n\n৳120\nAdd to Cart\nView Details",
+      "href": "/book/119350/ইসলামী-গল্প-সিরিজ-২",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nতাসাউফ ও আত্মশুদ্ধি\n\n(شيخ الاسلام مفتي محمد تقي عثماني) শাইখুল ইসলাম মুফতী মুহাম্মাদ তাকী উসমানী\n\n(6)\n\nProduct in stock\n\n৳250\n\n৳500\nAdd to Cart\nView Details",
+      "href": "/book/350726/তাসাউফ-ও-আত্মশুদ্ধি",
+      "aria": ""
+    },
+    {
+      "text": "51\n\nনূরানী পূর্ণাঙ্গ অজিফা শরীফ (লেমি)\n\nমাওলানা মুহাম্মদ ইব্রাহীম\n\n(29)\n\nProduct in stock\n\n৳186\n\n৳380\nAdd to Cart\nView Details",
+      "href": "/book/31318/নূরানী-পূর্ণাঙ্গ-অজিফা-শরীফ-লেমি",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nদ্য গ্রেট গেইম\n\nমুহাম্মাদ আতীক উল্লাহ\n\n(19)\n\nProduct in stock\n\n৳460\n\n৳920\nAdd to Cart\nView Details",
+      "href": "/book/436373/দ্য-গ্রেট-গেইম",
+      "aria": ""
+    },
+    {
+      "text": "56\n\nরিয়াদুস সালিহীন - প্রথম ও দ্বিতীয় খণ্ড\n\nইমাম মুহিউদ্দীন ইয়াহইয়া আন-নববী (রহ.)\n\n(32)\n\nProduct in stock\n\n৳799\n\n৳1800\nAdd to Cart\nView Details",
+      "href": "/book/339055/রিয়াদুস-সালিহীন-প্রথম-ও-দ্বিতীয়-খণ্ড",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nজীবন জাগার সিরিজ - ১৪ (আই লাভ ইউ)\n\nমুহাম্মাদ আতীক উল্লাহ\n\n(39)\n\nProduct in stock\n\n৳140\n\n৳280\nAdd to Cart\nView Details",
+      "href": "/book/153103/জীবন-জাগার-সিরিজ-১৪-আই-লাভ-ইউ",
+      "aria": ""
+    },
+    {
+      "text": "51\n\nছহীহ নূরানী পূর্ণাঙ্গ অজিফা শরীফ (সাদা)\n\nমাওলানা মুহাম্মদ ইব্রাহীম\n\n(21)\n\nProduct in stock\n\n৳172\n\n৳350\nAdd to Cart\nView Details",
+      "href": "/book/12542/ছহীহ-নূরানী-পূর্ণাঙ্গ-অজিফা-শরীফ-সাদা",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nআল আযকার-প্রিমিয়াম এক ভলিউমে বক্সসহ পরিমার্জিত তৃতীয় সংস্করণ\n\nইমাম মুহিউদ্দীন ইয়াহইয়া আন-নববী (রহ.)\n\n(38)\n\nProduct in stock\n\n৳695\n\n৳1390\nAdd to Cart\nView Details",
+      "href": "/book/209877/আল-আযকার-প্রিমিয়াম-এক-ভলিউমে-বক্সসহ-পরিমার্জিত-তৃতীয়-সংস্করণ",
+      "aria": ""
+    },
+    {
+      "text": "51\n\nউম্মুল মো’মেনীন হযরত খাদিজা (রা.) জীবনী\n\nমাওলানা মুহাম্মদ আবুল কালাম গাজীপুরী\n\n(9)\n\nProduct in stock\n\n৳99\n\n৳200\nAdd to Cart\nView Details",
+      "href": "/book/83554/উম্মুল-মোমেনীন-হযরত-খাদিজা-রা-জীবনী",
+      "aria": ""
+    },
+    {
+      "text": "55\n\nসহীহ নামায শিক্ষা\n\nমুযযাম্মিলুল হক\n\n(10)\n\nProduct in stock\n\n৳11\n\n৳25\nAdd to Cart\nView Details",
+      "href": "/book/46724/সহীহ-নামায-শিক্ষা",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nজুমুআর বয়ানে সমকালীন বিশ্ব ১\n\nমুফতী জাহীদুল ইসলাম\n\n(12)\n\nProduct in stock\n\n৳399\n\n৳800\nAdd to Cart\nView Details",
+      "href": "/book/98572/জুমুআর-বয়ানে-সমকালীন-বিশ্ব-১",
+      "aria": ""
+    },
+    {
+      "text": "53\n\nসুখময় জীবন উপভোগ করুন\n\nড. মুহাম্মাদ ইবনে আবদুর রহমান আরিফী\n\n(60)\n\nProduct in stock\n\n৳353\n\n৳750\nAdd to Cart\nView Details",
+      "href": "/book/113739/সুখময়-জীবন-উপভোগ-করুন",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nইসলামে দাস দাসী ব্যবস্থা\n\nডা. শামসুল আরেফীন\n\n(24)\n\nProduct in stock\n\n৳240\n\n৳480\nAdd to Cart\nView Details",
+      "href": "/book/230040/ইসলামে-দাস-দাসী-ব্যবস্থা",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nদৈনন্দিন জীবনে প্রিয় নবীর সুন্নাতসমূহ\n\nআরেফ বিল্লাহ মাওলানা শাহ হাকীম মুহাম্মদ আখতার সাহেব (রহ.) (করাচী)\n\n(21)\n\nProduct in stock\n\n৳70\n\n৳140\nAdd to Cart\nView Details",
+      "href": "/book/100722/দৈনন্দিন-জীবনে-প্রিয়-নবীর-সুন্নাতসমূহ",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nউদ্দেশ্যহীন আর কত দিন?\n\nউস্তাদ মোহাম্মদ হোবলোস\n\n(31)\n\nProduct in stock\n\n৳300\n\n৳600\n\neBook available\n\nAdd to Cart\nView Details",
+      "href": "/book/288507/উদ্দেশ্যহীন-আর-কত-দিন",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nআপনার স্বপ্নের ব্যাখ্যা (১ম ও ২য় খণ্ড)\n\nআল্লামা মুহাম্মদ ইবনে সীরীন (রহ.)\n\n(15)\n\nProduct in stock\n\n৳600\n\n৳1200\nAdd to Cart\nView Details",
+      "href": "/book/221457/আপনার-স্বপ্নের-ব্যাখ্যা-১ম-ও-২য়-খণ্ড",
+      "aria": ""
+    },
+    {
+      "text": "51\n\nহযরত মা ফাতেমা (রা.) জীবনী\n\nমাওলানা মোঃ লিয়াকত আলী\n\n(14)\n\nProduct in stock\n\n৳99\n\n৳200\nAdd to Cart\nView Details",
+      "href": "/book/83549/হযরত-মা-ফাতেমা-রা-জীবনী",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nনফসের ধোঁকা ও আত্মনিয়ন্ত্রণ\n\nহাবীব কাদরি\n\n(13)\n\nProduct in stock\n\n৳270\n\n৳540\n\neBook available\n\nAdd to Cart\nView Details",
+      "href": "/book/338154/নফসের-ধোঁকা-ও-আত্মনিয়ন্ত্রণ",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nঅপরাহ্ণ\n\nহুমায়ূন আহমেদ\n\n(33)\n\nProduct in stock\n\n৳160\n\n৳200\nAdd to Cart\nView Details",
+      "href": "/book/130/অপরাহ্ণ",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nমিসির আলি সমগ্র ২\n\nহুমায়ূন আহমেদ\n\n(144)\n\nProduct in stock\n\n৳400\n\n৳500\nAdd to Cart\nView Details",
+      "href": "/book/15313/মিসির-আলি-সমগ্র-২",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nইস্টিশন\n\nহুমায়ূন আহমেদ\n\n(34)\n\nProduct in stock\n\n৳200\n\n৳250\nAdd to Cart\nView Details",
+      "href": "/book/879/ইস্টিশন",
+      "aria": ""
+    },
+    {
+      "text": "14\n\nসূর্যের দিন\n\nহুমায়ূন আহমেদ\n\n(44)\n\nProduct in stock\n\n৳138\n\n৳160\nAdd to Cart\nView Details",
+      "href": "/book/1252/সূর্যের-দিন",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nময়ূরাক্ষী\n\nহুমায়ূন আহমেদ\n\n(288)\n\nProduct in stock\n\n৳180\n\n৳225\nAdd to Cart\nView Details",
+      "href": "/book/890/ময়ূরাক্ষী",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nপ্রেমের উপন্যাস সমগ্র : বাদল দিনের প্রথম কদম ফুল\n\nহুমায়ূন আহমেদ\n\n(39)\n\nProduct in stock\n\n৳640\n\n৳800\nAdd to Cart\nView Details",
+      "href": "/book/876/প্রেমের-উপন্যাস-সমগ্র-বাদল-দিনের-প্রথম-কদম-ফুল",
+      "aria": ""
+    },
+    {
+      "text": "14\n\nদরজার ওপাশে\n\nহুমায়ূন আহমেদ\n\n(64)\n\nProduct in stock\n\n৳241\n\n৳280\nAdd to Cart\nView Details",
+      "href": "/book/8981/দরজার-ওপাশে",
+      "aria": ""
+    },
+    {
+      "text": "14\n\nযখন গিয়েছে ডুবে পঞ্চমীর চাঁদ\n\nহুমায়ূন আহমেদ\n\n(72)\n\nProduct in stock\n\n৳138\n\n৳160\nAdd to Cart\nView Details",
+      "href": "/book/1253/যখন-গিয়েছে-ডুবে-পঞ্চমীর-চাঁদ",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nজীবনকৃষ্ণ মেমোরিয়াল হাইস্কুল\n\nহুমায়ূন আহমেদ\n\n(38)\n\nProduct in stock\n\n৳160\n\n৳200\nAdd to Cart\nView Details",
+      "href": "/book/886/জীবনকৃষ্ণ-মেমোরিয়াল-হাইস্কুল",
+      "aria": ""
+    },
+    {
+      "text": "14\n\nসম্রাট\n\nহুমায়ূন আহমেদ\n\n(44)\n\nProduct in stock\n\n৳163\n\n৳190\nAdd to Cart\nView Details",
+      "href": "/book/1261/সম্রাট",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nঅন্যভুবন\n\nহুমায়ূন আহমেদ\n\n(57)\n\nProduct in stock\n\n৳200\n\n৳250\nAdd to Cart\nView Details",
+      "href": "/book/883/অন্যভুবন",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nবাঘবন্দি মিসির আলি\n\nহুমায়ূন আহমেদ\n\n(35)\n\nProduct in stock\n\n৳200\n\n৳250\nAdd to Cart\nView Details",
+      "href": "/book/892/বাঘবন্দি-মিসির-আলি",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nতিনি ও সে\n\nহুমায়ূন আহমেদ\n\n(35)\n\nProduct in stock\n\n৳108\n\n৳135\nAdd to Cart\nView Details",
+      "href": "/book/875/তিনি-ও-সে",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nএইসব দিনরাত্রি\n\nহুমায়ূন আহমেদ\n\n(72)\n\nProduct in stock\n\n৳400\n\n৳500\nAdd to Cart\nView Details",
+      "href": "/book/880/এইসব-দিনরাত্রি",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nহিমু সমগ্র\n\nহুমায়ূন আহমেদ\n\n(318)\n\nProduct in stock\n\n৳800\n\n৳1000\nAdd to Cart\nView Details",
+      "href": "/book/201/হিমু-সমগ্র",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nহিমু সমগ্র ২য় খণ্ড\n\nহুমায়ূন আহমেদ\n\n(117)\n\nProduct in stock\n\n৳480\n\n৳600\nAdd to Cart\nView Details",
+      "href": "/book/53922/হিমু-সমগ্র-২য়-খণ্ড",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nতোমাকে\n\nহুমায়ূন আহমেদ\n\n(187)\n\nProduct in stock\n\n৳180\n\n৳225\nAdd to Cart\nView Details",
+      "href": "/book/884/তোমাকে",
+      "aria": ""
+    },
+    {
+      "text": "30\n\nমিসমিদের কবচ\n\nবিভূতিভূষণ বন্দ্যোপাধ্যায়\n\n(39)\n\nProduct in stock\n\n৳105\n\n৳150\nAdd to Cart\nView Details",
+      "href": "/book/346346/মিসমিদের-কবচ",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nহরতন ইশকাপন\n\nহুমায়ূন আহমেদ\n\n(57)\n\nProduct in stock\n\n৳160\n\n৳200\nAdd to Cart\nView Details",
+      "href": "/book/129/হরতন-ইশকাপন",
+      "aria": ""
+    },
+    {
+      "text": "14\n\nহিমু এবং একটি রাশিয়ান পরী\n\nহুমায়ূন আহমেদ\n\n(39)\n\nProduct in stock\n\n৳172\n\n৳200\nAdd to Cart\nView Details",
+      "href": "/book/4883/হিমু-এবং-একটি-রাশিয়ান-পরী",
+      "aria": ""
+    },
+    {
+      "text": "10\n\nকিউএনএ মেডিকেল এনালাইসিস মেগাবুক রসায়ন\n\nকিউএনএ পাবলিকেশন্স লেখক পরিষদ\n\n(3)\n\nProduct in stock\n\n৳612\n\n৳680\nAdd to Cart\nView Details",
+      "href": "/book/568062/কিউএনএ-মেডিকেল-এনালাইসিস-মেগাবুক-রসায়ন",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nইঞ্জিনিয়ারিং মাস্টার প্রশ্নব্যাংক- রসায়ন অংশ\n\nউদ্ভাস একাডেমিক এন্ড এডমিশন কেয়ার\n\n(1)\n\nProduct in stock\n\n৳612\n\n৳765\nAdd to Cart\nView Details",
+      "href": "/book/572921/ইঞ্জিনিয়ারিং-মাস্টার-প্রশ্নব্যাংক-রসায়ন-অংশ",
+      "aria": ""
+    },
+    {
+      "text": "15\n\nকিউএনএ ভার্সিটি ক ইউনিট অ্যানালাইসিস মেগাবুক বান্ডেল\n\nকিউএনএ পাবলিকেশন্স লেখক পরিষদ\n\n(25)\n\nProduct in stock\n\n৳2210\n\n৳2600\nAdd to Cart\nView Details",
+      "href": "/book/568057/কিউএনএ-ভার্সিটি-ক-ইউনিট-অ্যানালাইসিস-মেগাবুক-বান্ডেল",
+      "aria": ""
+    },
+    {
+      "text": "10\n\nকিউএনএ মেডিকেল এনালাইসিস মেগাবুক পদার্থবিজ্ঞান\n\nকিউএনএ পাবলিকেশন্স লেখক পরিষদ\n\n(3)\n\nProduct in stock\n\n৳612\n\n৳680\nAdd to Cart\nView Details",
+      "href": "/book/568063/কিউএনএ-মেডিকেল-এনালাইসিস-মেগাবুক-পদার্থবিজ্ঞান",
+      "aria": ""
+    },
+    {
+      "text": "15\n\nসূর্যতামসী\n\nকৌশিক মজুমদার\n\n(8)\n\nProduct in stock\n\n৳638\n\n৳750\nAdd to Cart\nView Details",
+      "href": "/book/265686/সূর্যতামসী",
+      "aria": ""
+    },
+    {
+      "text": "মেডিক্যাল সিক্রেট ফাইলস ২০২৬\n\nবায়োলোজি হেটার্স\n\n(9)\n\nProduct in stock\n\n৳2500\n\nAdd to Cart\nView Details",
+      "href": "/book/569570/মেডিক্যাল-সিক্রেট-ফাইলস-২০২৬",
+      "aria": ""
+    },
+    {
+      "text": "10\n\nকিউএনএ মেডিকেল এনালাইসিস মেগাবুক জীববিজ্ঞান\n\nকিউএনএ পাবলিকেশন্স লেখক পরিষদ\n\n(4)\n\nProduct in stock\n\n৳612\n\n৳680\nAdd to Cart\nView Details",
+      "href": "/book/568064/কিউএনএ-মেডিকেল-এনালাইসিস-মেগাবুক-জীববিজ্ঞান",
+      "aria": ""
+    },
+    {
+      "text": "10\n\nকিউএনএ মেডিকেল এনালাইসিস মেগাবুক সাধারণ জ্ঞান, ইংরেজি ও মানবিক\n\nকিউএনএ পাবলিকেশন্স লেখক পরিষদ\n\n(7)\n\nProduct in stock\n\n৳612\n\n৳680\nAdd to Cart\nView Details",
+      "href": "/book/568065/কিউএনএ-মেডিকেল-এনালাইসিস-মেগাবুক-সাধারণ-জ্ঞান-ইংরেজি-ও-মানবিক",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nইঞ্জিনিয়ারিং মাস্টার প্রশ্নব্যাংক- পদার্থবিজ্ঞান অংশ\n\nউদ্ভাস একাডেমিক এন্ড এডমিশন কেয়ার\n\n(1)\n\nProduct in stock\n\n৳780\n\n৳975\nAdd to Cart\nView Details",
+      "href": "/book/572919/ইঞ্জিনিয়ারিং-মাস্টার-প্রশ্নব্যাংক-পদার্থবিজ্ঞান-অংশ",
+      "aria": ""
+    },
+    {
+      "text": "15\n\nকিউএনএ মেডিকেল অ্যানালাইসিস মেগাবুক বান্ডেল\n\nকিউএনএ পাবলিকেশন্স লেখক পরিষদ\n\n(5)\n\nProduct in stock\n\n৳2312\n\n৳2720\nAdd to Cart\nView Details",
+      "href": "/book/568066/কিউএনএ-মেডিকেল-অ্যানালাইসিস-মেগাবুক-বান্ডেল",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nBUET প্রশ্নব্যাংক with Model Test\n\nউদ্ভাস একাডেমিক এন্ড এডমিশন কেয়ার\n\n(2)\n\nProduct in stock\n\n৳360\n\n৳450\nAdd to Cart\nView Details",
+      "href": "/book/572916/buet-প্রশ্নব্যাংক-with-model-test",
+      "aria": ""
+    },
+    {
+      "text": "বিসিএস প্রিলি মাস্টার প্রশ্নব্যাংক\n\nউত্তরণ ক্যারিয়ার এন্ড স্কিলস একাডেমি\n\n(12)\n\nProduct in stock\n\n৳850\n\nAdd to Cart\nView Details",
+      "href": "/book/538685/বিসিএস-প্রিলি-মাস্টার-প্রশ্নব্যাংক",
+      "aria": ""
+    },
+    {
+      "text": "কোয়ান্টিটেটিভ অ্যাপ্টিটিউড\n\nআর. এস. আগারওয়াল\n\nProduct in stock\n\n৳1300\n\nAdd to Cart\nView Details",
+      "href": "/book/471022/কোয়ান্টিটেটিভ-অ্যাপ্টিটিউড",
+      "aria": ""
+    },
+    {
+      "text": "10\n\nকিউএনএ ভার্সিটি ক ইউনিট অ্যানালাইসিস মেগাবুক পদার্থবিজ্ঞান\n\nকিউএনএ পাবলিকেশন্স লেখক পরিষদ\n\n(12)\n\nProduct in stock\n\n৳585\n\n৳650\nAdd to Cart\nView Details",
+      "href": "/book/568053/কিউএনএ-ভার্সিটি-ক-ইউনিট-অ্যানালাইসিস-মেগাবুক-পদার্থবিজ্ঞান",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nইঞ্জিনিয়ারিং মাস্টার প্রশ্নব্যাংক- উচ্চতর গণিত অংশ\n\nউদ্ভাস একাডেমিক এন্ড এডমিশন কেয়ার\n\n(1)\n\nProduct in stock\n\n৳956\n\n৳1195\nAdd to Cart\nView Details",
+      "href": "/book/572920/ইঞ্জিনিয়ারিং-মাস্টার-প্রশ্নব্যাংক-উচ্চতর-গণিত-অংশ",
+      "aria": ""
+    },
+    {
+      "text": "30\n\nইঞ্জিনিয়ারিং মাস্টার প্রশ্নব্যাংক (পদার্থবিজ্ঞান অংশ, রসায়ন অংশ, উচ্চতর গণিত অংশ)\n\nউদ্ভাস একাডেমিক এন্ড এডমিশন কেয়ার\n\n(14)\n\nProduct in stock\n\n৳2055\n\n৳2935\nAdd to Cart\nView Details",
+      "href": "/book/572937/ইঞ্জিনিয়ারিং-মাস্টার-প্রশ্নব্যাংক-পদার্থবিজ্ঞান-অংশ-রসায়ন-অংশ-উচ্চতর-গণিত-অংশ",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nছোটদের আশারায়ে মুবাশশারা সিরিজ\n\nসালওয়া আনানি\n\nProduct in stock\n\n৳150\n\n৳300\n\neBook available\n\nAdd to Cart\nView Details",
+      "href": "/book/292712/ছোটদের-আশারায়ে-মুবাশশারা-সিরিজ",
+      "aria": ""
+    },
+    {
+      "text": "30\n\nমিসমিদের কবচ\n\nবিভূতিভূষণ বন্দ্যোপাধ্যায়\n\n(39)\n\nProduct in stock\n\n৳105\n\n৳150\nAdd to Cart\nView Details",
+      "href": "/book/346346/মিসমিদের-কবচ",
+      "aria": ""
+    },
+    {
+      "text": "51\n\nছোটদের গল্পে গল্পে মজার জোকস\n\nগাজী প্রকাশনী\n\n(2)\n\nProduct in stock\n\n৳89\n\n৳180\nAdd to Cart\nView Details",
+      "href": "/book/275835/ছোটদের-গল্পে-গল্পে-মজার-জোকস",
+      "aria": ""
+    },
+    {
+      "text": "14\n\nসেরা কিশোর গল্প\n\nহুমায়ূন আহমেদ\n\n(13)\n\nProduct in stock\n\n৳344\n\n৳400\nAdd to Cart\nView Details",
+      "href": "/book/114125/সেরা-কিশোর-গল্প",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nতালিবানে ইলম পথ ও পাথেয়\n\nমাওলানা মুহাম্মাদ আবদুল মালেক\n\n(14)\n\nProduct in stock\n\n৳395\n\n৳790\nAdd to Cart\nView Details",
+      "href": "/book/46428/তালিবানে-ইলম-পথ-ও-পাথেয়",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nজীবন গড়ার গল্প : গায়েবী খাযানা\n\nহাফেজ মাওলানা মোঃ সাখাওয়াত হোসাইন\n\n(7)\n\nProduct in stock\n\n৳60\n\n৳120\nAdd to Cart\nView Details",
+      "href": "/book/44660/জীবন-গড়ার-গল্প-গায়েবী-খাযানা",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nছোটদের সহীহ হাদীস শিক্ষা : হাদীসের আলো\n\nশায়খ মুহাম্মাদ আওয়ামাহ হাফিযাহুল্লাহ\n\n(7)\n\nProduct in stock\n\n৳140\n\n৳280\nAdd to Cart\nView Details",
+      "href": "/book/121561/ছোটদের-সহীহ-হাদীস-শিক্ষা-হাদীসের-আলো",
+      "aria": ""
+    },
+    {
+      "text": "44\n\nগাণিতিক সূত্র সমাহার\n\nহারুন-অর-রশিদ\n\n(4)\n\nProduct in stock\n\n৳39\n\n৳70\nAdd to Cart\nView Details",
+      "href": "/book/100664/গাণিতিক-সূত্র-সমাহার",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nবড় যদি হতে চাও\n\nমুহাম্মদ যাইনুল আবিদীন\n\n(19)\n\nProduct in stock\n\n৳180\n\n৳360\nAdd to Cart\nView Details",
+      "href": "/book/143032/বড়-যদি-হতে-চাও",
+      "aria": ""
+    },
+    {
+      "text": "51\n\nইসলামী গল্প সিরিজ-২\n\nমাওলানা মুহাম্মদ ইলিয়াছ\n\n(34)\n\nProduct in stock\n\n৳59\n\n৳120\nAdd to Cart\nView Details",
+      "href": "/book/119350/ইসলামী-গল্প-সিরিজ-২",
+      "aria": ""
+    },
+    {
+      "text": "31\n\nকিডস স্পোকেন ইংলিশ\n\nমাহফুজ আলম\n\n(2)\n\nProduct in stock\n\n৳310\n\n৳450\nAdd to Cart\nView Details",
+      "href": "/book/421039/কিডস-স্পোকেন-ইংলিশ",
+      "aria": ""
+    },
+    {
+      "text": "14\n\nসূর্যের দিন\n\nহুমায়ূন আহমেদ\n\n(44)\n\nProduct in stock\n\n৳138\n\n৳160\nAdd to Cart\nView Details",
+      "href": "/book/1252/সূর্যের-দিন",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nমজার ভূত\n\nহুমায়ূন আহমেদ\n\n(33)\n\nProduct in stock\n\n৳160\n\n৳200\nAdd to Cart\nView Details",
+      "href": "/book/856/মজার-ভূত",
+      "aria": ""
+    },
+    {
+      "text": "45\n\nআরণ্যক\n\nবিভূতিভূষণ বন্দ্যোপাধ্যায়\n\n(17)\n\nProduct in stock\n\n৳165\n\n৳300\nAdd to Cart\nView Details",
+      "href": "/book/219940/আরণ্যক",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nছোটদের যত লেখা\n\nহুমায়ূন আহমেদ\n\n(11)\n\nProduct in stock\n\n৳280\n\n৳350\nAdd to Cart\nView Details",
+      "href": "/book/75/ছোটদের-যত-লেখা",
+      "aria": ""
+    },
+    {
+      "text": "20\n\nতিনি ও সে\n\nহুমায়ূন আহমেদ\n\n(35)\n\nProduct in stock\n\n৳108\n\n৳135\nAdd to Cart\nView Details",
+      "href": "/book/875/তিনি-ও-সে",
+      "aria": ""
+    },
+    {
+      "text": "14\n\nভৌতিক অমনিবাস\n\nহুমায়ূন আহমেদ\n\n(14)\n\nProduct in stock\n\n৳430\n\n৳500\nAdd to Cart\nView Details",
+      "href": "/book/1262/ভৌতিক-অমনিবাস",
+      "aria": ""
+    },
+    {
+      "text": "52\n\nছোটোদের হযরত আয়েশা (রা.)\n\nগাজী প্রকাশনী\n\n(1)\n\nProduct in stock\n\n৳86\n\n৳180\nAdd to Cart\nView Details",
+      "href": "/book/301483/ছোটোদের-হযরত-আয়েশা-রা",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nহে আমার ছেলে\n\nড. শায়খ আলী তানতাবী রাহ.\n\n(7)\n\nProduct in stock\n\n৳30\n\n৳60\nAdd to Cart\nView Details",
+      "href": "/book/148968/হে-আমার-ছেলে",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nউদ্দেশ্যহীন আর কত দিন?\n\nউস্তাদ মোহাম্মদ হোবলোস\n\n(31)\n\nProduct in stock\n\n৳300\n\n৳600\n\neBook available\n\nAdd to Cart\nView Details",
+      "href": "/book/288507/উদ্দেশ্যহীন-আর-কত-দিন",
+      "aria": ""
+    },
+    {
+      "text": "51\n\nসফল জীবনের খোঁজে\n\nমাওলানা যুলফিকার আহমদ নকশবন্দী\n\n(1)\n\nProduct in stock\n\n৳99\n\n৳200\nAdd to Cart\nView Details",
+      "href": "/book/420219/সফল-জীবনের-খোঁজে",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nনফসের ধোঁকা ও আত্মনিয়ন্ত্রণ\n\nহাবীব কাদরি\n\n(13)\n\nProduct in stock\n\n৳270\n\n৳540\n\neBook available\n\nAdd to Cart\nView Details",
+      "href": "/book/338154/নফসের-ধোঁকা-ও-আত্মনিয়ন্ত্রণ",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nআত্মবিচার : বিশুদ্ধ জীবনের ভিত্তি\n\nইমাম ইবনু আবিদ দুনিয়া রাহ.\n\n(3)\n\nProduct in stock\n\n৳115\n\n৳230\nAdd to Cart\nView Details",
+      "href": "/book/233112/আত্মবিচার-বিশুদ্ধ-জীবনের-ভিত্তি",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nঅস্তিত্বের কথা\n\nনাদিউজ্জামান রিজভী\n\n(3)\n\nProduct in stock\n\n৳180\n\n৳360\nAdd to Cart\nView Details",
+      "href": "/book/436339/অস্তিত্বের-কথা",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nআপনি নন অভ্যাসের দাস\n\nড. মাশআল ফালাহি\n\n(4)\n\nProduct in stock\n\n৳100\n\n৳200\nAdd to Cart\nView Details",
+      "href": "/book/225385/আপনি-নন-অভ্যাসের-দাস",
+      "aria": ""
+    },
+    {
+      "text": "50\n\nশেষ ভালো যার\n\nমুফতি শুয়াইবুল্লাহ খান মিফতাহী\n\n(3)\n\nProduct in stock\n\n৳180\n\n৳360\n\neBook available\n\nAdd to Cart\nView Details",
+      "href": "/book/218097/শেষ-ভালো-যার",
+      "aria": ""
+    },
+    {
+      "text": "51\n\nআপনি অবশ্যই বিজয়ী হবেন\n\nমোস্তাক আহ্‌মাদ\n\n(3)\n\nProduct in stock\n\n৳89\n\n৳180\nAdd to Cart\nView Details",
+      "href": "/book/75459/আপনি-অবশ্যই-বিজয়ী-হবেন",
+      "aria": ""
+    }
+  ],
+  "body_has_authors": true,
+  "body_has_publishers": true,
+  "body_has_sort": true
+}

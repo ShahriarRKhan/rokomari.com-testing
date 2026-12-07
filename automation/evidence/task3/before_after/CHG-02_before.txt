@@ -1,0 +1,3 @@
+tests/test_public_search.py::test_public_search_returns_or_handles_an_empty_state()
+
+    assert "Search" in content or "Showing" in content or len(content) > 100

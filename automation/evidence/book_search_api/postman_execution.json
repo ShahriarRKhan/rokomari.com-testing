@@ -1,0 +1,59 @@
+{
+  "timestamp_utc": "2026-12-06T05:58:37Z",
+  "executed_in": "Postman",
+  "workspace": {
+    "id": "291fd0fe-5c0c-457e-904c-14baf54aeba8",
+    "name": "Default workspace"
+  },
+  "collection": {
+    "id": "8cfb6e83-2c4b-4b57-bf45-a69a884d05be",
+    "uid": "60747004-8cfb6e83-2c4b-4b57-bf45-a69a884d05be",
+    "name": "Rokomari Book Search API Testing"
+  },
+  "requests": [
+    {
+      "test_id": "API-BS-01",
+      "name": "API-BS-01 and API-BS-02 and API-BS-03 Valid Search",
+      "id": "a2cbffe1-49f1-4f50-bc07-c47413f65a78",
+      "uid": "60747004-a2cbffe1-49f1-4f50-bc07-c47413f65a78",
+      "method": "GET",
+      "url": "https://www.rokomari.com/search?term=%E0%A6%B9%E0%A6%BF%E0%A6%AE%E0%A7%81",
+      "keyword": "হিমু",
+      "postman_status": "OK",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "body_length": 527681,
+      "unique_book_links": 128,
+      "internal_error": false,
+      "application_error": false,
+      "himu_present": true,
+      "execution_status": "PASS",
+      "scope": "HTML public search response"
+    },
+    {
+      "test_id": "API-BS-06",
+      "name": "API-BS-06 No-Results Search",
+      "id": "2f16ad22-034c-48e0-80c6-6e6712e5e67f",
+      "uid": "60747004-2f16ad22-034c-48e0-80c6-6e6712e5e67f",
+      "method": "GET",
+      "url": "https://www.rokomari.com/search?term=qzxvNoSuchRokomariBook_84721",
+      "keyword": "qzxvNoSuchRokomariBook_84721",
+      "postman_status": "OK",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "body_length": null,
+      "unique_book_links": null,
+      "internal_error": false,
+      "application_error": false,
+      "negative_keyword_present": true,
+      "execution_status": "PASS",
+      "scope": "Verified browser no-results state: 0 rendered book cards"
+    }
+  ],
+  "limitations": [
+    "No Rokomari JSON search API was found.",
+    "No JSON title field or schema was established.",
+    "The negative case is not claimed to prove an empty search result.",
+    "No secrets or sensitive response headers are stored in this evidence."
+  ]
+}

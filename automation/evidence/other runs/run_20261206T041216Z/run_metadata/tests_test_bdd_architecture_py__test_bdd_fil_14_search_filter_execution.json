@@ -1,0 +1,26 @@
+{
+  "test": "tests/test_bdd_architecture.py::test_bdd_fil_14_search_filter",
+  "url": "https://www.rokomari.com/search?term=%E0%A6%B9%E0%A6%BF%E0%A6%AE%E0%A7%81&authorIds=1",
+  "title": "Search Page | Rokomari.com",
+  "outcome": "passed",
+  "console_errors": [
+    "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+    "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+    "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+    "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+    "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+    "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+    "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+    "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+    "Failed to load resource: the server responded with a status of 503 ()",
+    "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+    "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+    "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector"
+  ],
+  "failed_responses": [
+    {
+      "url": "https://survey.rokomari.io/js/surveys.umd.cjs",
+      "status": 503
+    }
+  ]
+}

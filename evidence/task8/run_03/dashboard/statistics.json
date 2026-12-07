@@ -1,0 +1,50 @@
+{
+  "Mock Public Search GET" : {
+    "transaction" : "Mock Public Search GET",
+    "sampleCount" : 1,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 3.0,
+    "medianResTime" : 3.0,
+    "minResTime" : 3.0,
+    "maxResTime" : 3.0,
+    "pct1ResTime" : 3.0,
+    "pct2ResTime" : 3.0,
+    "pct3ResTime" : 3.0,
+    "throughput" : 333.3333333333333,
+    "receivedKBytesPerSec" : 65.10416666666667,
+    "sentKBytesPerSec" : 69.66145833333333
+  },
+  "Mock Homepage GET" : {
+    "transaction" : "Mock Homepage GET",
+    "sampleCount" : 1,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 34.0,
+    "medianResTime" : 34.0,
+    "minResTime" : 34.0,
+    "maxResTime" : 34.0,
+    "pct1ResTime" : 34.0,
+    "pct2ResTime" : 34.0,
+    "pct3ResTime" : 34.0,
+    "throughput" : 29.41176470588235,
+    "receivedKBytesPerSec" : 6.261488970588235,
+    "sentKBytesPerSec" : 5.773207720588235
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 2,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 18.5,
+    "medianResTime" : 18.5,
+    "minResTime" : 3.0,
+    "maxResTime" : 34.0,
+    "pct1ResTime" : 34.0,
+    "pct2ResTime" : 34.0,
+    "pct3ResTime" : 34.0,
+    "throughput" : 1.9120458891013383,
+    "receivedKBytesPerSec" : 0.39025155353728486,
+    "sentKBytesPerSec" : 0.3874507050669216
+  }
+}

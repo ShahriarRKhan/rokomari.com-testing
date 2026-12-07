@@ -1,0 +1,31 @@
+Rokomari Book Search API Testing Attempt
+Timestamp: 2026-12-06
+Scope: Ordinary read-only public search requests only
+Safety: No account, cart, checkout, payment, authentication, or mutation operation performed
+
+[EXECUTION 1]
+URL: https://www.rokomari.com/search?term=%E0%A6%B9%E0%A6%BF%E0%A6%AE%E0%A7%81
+Method: GET
+Final status: 200
+Content-Type: text/html; charset=utf-8
+Response bytes: 551542
+Internal/application error text: absent
+Result: HTML search page returned
+
+[EXECUTION 2]
+URL: https://www.rokomari.com/search?term=zzzz-no-such-rokomari-book-xyz-2026
+Method: GET
+Final status: 200
+Content-Type: text/html; charset=utf-8
+Response bytes: 486374
+Internal/application error text: absent
+Empty-result DOM/API behavior: not verified
+Result: Negative HTML request completed, but no API empty-result contract was established
+
+[NETWORK DISCOVERY]
+Book-search Fetch/XHR endpoint: not observed
+Response format: text/html; charset=utf-8
+Cloudflare challenge/RUM requests: observed; excluded from search API evidence
+
+[EXECUTION CONTROL]
+A Playwright browser execution wrapper was stopped after exceeding the 120-second tool wait because no completed output was produced. No further production requests were sent and no failed result was represented as passed.

@@ -1,0 +1,25 @@
+test=tests/test_public_search.py::test_public_search_returns_or_handles_an_empty_state[SRCH-02-\u09b9\u09bf\u09ae\u09c1]
+url=https://www.rokomari.com/search?term=%E0%A6%B9%E0%A6%BF%E0%A6%AE%E0%A7%81
+title=Search Page | Rokomari.com
+outcome=passed
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+console_error=Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector
+failed_response=503 https://survey.rokomari.io/js/surveys.umd.cjs

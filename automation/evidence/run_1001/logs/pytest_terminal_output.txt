@@ -1,0 +1,17 @@
+Command: python -m pytest tests\test_public_search.py -q
+RUN_ID: run_1001
+
+Pytest failure excerpt from terminal output:
+
+...F..                                                                   [100%]
+
+FAILURES
+_ test_public_search_returns_or_handles_an_empty_state[SRCH-10-zzzz-no-such-rokomari-book-xyz-2026] _
+
+tests\test_public_search.py:48:
+    assert search.result_card_count() == 0
+E   assert 49 == 0
+E    + where 49 = result_card_count()
+
+1 failed, 5 passed in 137.41s (0:02:17)
+Exit code: 1

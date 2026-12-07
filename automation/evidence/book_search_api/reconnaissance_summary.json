@@ -1,0 +1,29 @@
+{
+  "timestamp_utc": "2026-12-06",
+  "scope": "ordinary-public-read-only-search",
+  "browser_navigation": {
+    "url": "https://www.rokomari.com/search?term=%E0%A6%B9%E0%A6%BF%E0%A6%AE%E0%A7%81",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8"
+  },
+  "xhr_fetch_application_search_endpoint_observed": false,
+  "direct_responses": {
+    "himu": {
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 551542,
+      "internal_or_application_error_text": false
+    },
+    "no_results_keyword": {
+      "keyword": "zzzz-no-such-rokomari-book-xyz-2026",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 486374,
+      "internal_or_application_error_text": false,
+      "empty_result_verified": false
+    }
+  },
+  "disposition": "BLOCKED",
+  "limitation": "No actual Rokomari book-search JSON API endpoint or JSON response contract was observed."
+}

@@ -1,0 +1,5 @@
+step_definitions/search_steps.py::no_results_state()
+
+    assert "Internal Server Error" not in body
+    assert "Application Error" not in body
+    assert public_search_page.result_card_count() == 0

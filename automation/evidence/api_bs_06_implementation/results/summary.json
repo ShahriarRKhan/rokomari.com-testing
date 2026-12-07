@@ -1,0 +1,20 @@
+{
+  "timestamp_utc": "2026-12-06T21:14:39.495700+00:00",
+  "run_id": "api_bs_06_implementation",
+  "target": "https://www.rokomari.com",
+  "target_mode": "live-public-non-state-changing",
+  "source_scenarios": 46,
+  "passed": 1,
+  "failed": 0,
+  "skipped": 0,
+  "errors": 0,
+  "deselected": 0,
+  "total_collected": 1,
+  "duration_seconds": 32.841,
+  "environment": {
+    "headless": true,
+    "base_url": "https://www.rokomari.com"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.8"
+}

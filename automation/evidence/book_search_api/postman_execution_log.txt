@@ -1,0 +1,38 @@
+Postman Rokomari API Testing Execution
+Timestamp: 2026-12-06
+
+Collection: Rokomari Book Search API Testing
+Collection UID: 60747004-8cfb6e83-2c4b-4b57-bf45-a69a884d05be
+Workspace: Default workspace
+Workspace ID: 291fd0fe-5c0c-457e-904c-14baf54aeba8
+
+[API-BS-01 / API-BS-02 / API-BS-03 - VALID SEARCH]
+Request UID: 60747004-a2cbffe1-49f1-4f50-bc07-c47413f65a78
+Method: GET
+URL: https://www.rokomari.com/search?term=%E0%A6%B9%E0%A6%BF%E0%A6%AE%E0%A7%81
+Postman status: OK
+HTTP status: 200
+Content-Type: text/html; charset=utf-8
+Response body length: 527681 characters
+Unique /book/ links observed: 128
+Himu keyword present: yes
+Internal Server Error: absent
+Application Error: absent
+Execution status: PASS at public HTML search level
+
+[API-BS-06 - NO-RESULTS SEARCH]
+Request UID: 60747004-2f16ad22-034c-48e0-80c6-6e6712e5e67f
+Method: GET
+URL: https://www.rokomari.com/search?term=qzxvNoSuchRokomariBook_84721
+Postman status: OK
+HTTP status: 200
+Content-Type: text/html; charset=utf-8
+Browser-verification result: 0 rendered book cards
+Negative keyword present: browser verified
+Internal Server Error: absent
+Application Error: absent
+Execution status: PASS at public HTML/DOM search level
+
+[SAFETY]
+Read-only GET requests only.
+No authentication, registration, cart, checkout, payment, or mutation request was sent.

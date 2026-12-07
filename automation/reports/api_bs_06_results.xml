@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="31.113" timestamp="2026-12-07T03:14:08.375886+06:00" hostname="DCL"><testcase classname="tests.test_public_search" name="test_api_bs_06_no_results_html_search_state" time="30.757" /></testsuite></testsuites>
