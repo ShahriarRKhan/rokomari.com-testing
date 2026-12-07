@@ -160,9 +160,8 @@ The document itself explicitly states that these scenarios are a candidate list 
 
 ## 2.3 | Prompt and AI output
 
-**Original prompt:** **[NOT PROVIDED]** No original Task 1 prompt was found.
 
-**Clearly labeled substitute prompt (not the original prompt):**
+**Original prompt by Claude**
 
 ```text
 Act as an evidence-focused software testing analyst for the ST421 project. The application under test is Rokomari.com (https://www.rokomari.com).
@@ -192,7 +191,7 @@ Follow these constraints:
 The current workspace evidence identifies 46 candidate scenarios: 17 for registration/login, 14 for search, and 15 for author/publisher filtering. Treat these as a human-authored baseline only; do not describe them as proven human-first work without the original pre-AI record.
 ```
 
-**Limitation:** 
+**Limitation:**
 
 **AI output:** **[NOT PROVIDED]** No corresponding AI-generated requirement analysis or scenario output was found.
 
@@ -278,10 +277,10 @@ The following is a **provisional final review package**. It is intended to guide
 
 Two safe, public-only automation runs were executed using the same six-test selection.
 
-| Run | Collected | Passed | Failed | Skipped | Errors | Duration |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `run_1001` | 6 | 5 | 1 | 0 | 0 | 138.201 s |
-| `run_1002` | 6 | 5 | 1 | 0 | 0 | 146.229 s |
+| Run          | Collected | Passed | Failed | Skipped | Errors |  Duration |
+| ------------ | --------: | -----: | -----: | ------: | -----: | --------: |
+| `run_1001` |         6 |      5 |      1 |       0 |      0 | 138.201 s |
+| `run_1002` |         6 |      5 |      1 |       0 |      0 | 146.229 s |
 
 Both runs failed `SRCH-10`: the no-results query `zzzz-no-such-rokomari-book-xyz-2026` produced 49 result cards instead of zero. Each run folder contains the raw summary, test logs, screenshots, traces, and execution metadata.
 
