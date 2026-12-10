@@ -1,0 +1,266 @@
+{
+  "created_at_utc": "2026-12-09T13:31:31.220326+00:00",
+  "historical_run_id": "run_20261206T041216Z",
+  "user_designated_run_ids": [
+    "run_20261209T122029Z_bdd_architecture",
+    "run_20261209T123324Z_bdd_architecture_repeat"
+  ],
+  "primary_comparison": "Run 1 vs Run 2 as requested in the follow-up; historical archive shown as a limited-evidence reference.",
+  "historical": {
+    "recorded_test_outcome_count": 5,
+    "recorded_pass_count": 5,
+    "aggregate_collected": null,
+    "failed": null,
+    "skipped": null,
+    "errors": null,
+    "duration_seconds": null,
+    "exit_code": null,
+    "recorded_pass_rate_percent": 100.0,
+    "pass_rate_scope": "5 preserved per-test browser JSON outcomes only; not a full-run rate"
+  },
+  "run_1": {
+    "run_id": "run_20261209T122029Z_bdd_architecture",
+    "summary": {
+      "timestamp_utc": "2026-12-09T12:23:02.311509+00:00",
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "target": "https://www.rokomari.com",
+      "target_mode": "live-public-non-state-changing",
+      "source_scenarios": 46,
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0,
+      "deselected": 0,
+      "total_collected": 7,
+      "duration_seconds": 144.437,
+      "environment": {
+        "headless": true,
+        "base_url": "https://www.rokomari.com"
+      },
+      "platform": "Windows-11-10.0.26300-SP0",
+      "python": "3.14.8"
+    },
+    "junit_duration_seconds": 143.211,
+    "junit_tests": {
+      "test_bdd_reg_07_duplicate_registration_blocked": {
+        "outcome": "PASS",
+        "duration_seconds": 0.012
+      },
+      "test_bdd_log_01_login_blocked": {
+        "outcome": "PASS",
+        "duration_seconds": 0.007
+      },
+      "test_bdd_srch_01_exact_title": {
+        "outcome": "PASS",
+        "duration_seconds": 25.443
+      },
+      "test_bdd_srch_10_no_results": {
+        "outcome": "PASS",
+        "duration_seconds": 6.611
+      },
+      "test_bdd_fil_01_author_filter": {
+        "outcome": "PASS",
+        "duration_seconds": 21.777
+      },
+      "test_bdd_fil_14_search_filter": {
+        "outcome": "PASS",
+        "duration_seconds": 14.912
+      },
+      "test_bdd_fil_15_filter_pagination": {
+        "outcome": "PASS",
+        "duration_seconds": 74.232
+      }
+    },
+    "exit_code": 0
+  },
+  "run_2": {
+    "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+    "summary": {
+      "timestamp_utc": "2026-12-09T12:36:59.335774+00:00",
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "target": "https://www.rokomari.com",
+      "target_mode": "live-public-non-state-changing",
+      "source_scenarios": 46,
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0,
+      "deselected": 0,
+      "total_collected": 7,
+      "duration_seconds": 207.276,
+      "environment": {
+        "headless": true,
+        "base_url": "https://www.rokomari.com"
+      },
+      "platform": "Windows-11-10.0.26300-SP0",
+      "python": "3.14.8"
+    },
+    "junit_duration_seconds": 205.436,
+    "junit_tests": {
+      "test_bdd_reg_07_duplicate_registration_blocked": {
+        "outcome": "PASS",
+        "duration_seconds": 0.027
+      },
+      "test_bdd_log_01_login_blocked": {
+        "outcome": "PASS",
+        "duration_seconds": 0.009
+      },
+      "test_bdd_srch_01_exact_title": {
+        "outcome": "PASS",
+        "duration_seconds": 28.339
+      },
+      "test_bdd_srch_10_no_results": {
+        "outcome": "PASS",
+        "duration_seconds": 10.503
+      },
+      "test_bdd_fil_01_author_filter": {
+        "outcome": "PASS",
+        "duration_seconds": 32.064
+      },
+      "test_bdd_fil_14_search_filter": {
+        "outcome": "PASS",
+        "duration_seconds": 22.494
+      },
+      "test_bdd_fil_15_filter_pagination": {
+        "outcome": "PASS",
+        "duration_seconds": 111.731
+      }
+    },
+    "exit_code": 0
+  },
+  "outcome_transitions_historical_to_run2": {
+    "PASS_TO_PASS": 5,
+    "UNKNOWN_TO_PASS": 2,
+    "unknown_means": "No retained historical execution metadata for that test; execution status is not inferred."
+  },
+  "durations_seconds": {
+    "run_20261209T122029Z_bdd_architecture": 144.437,
+    "run_20261209T123324Z_bdd_architecture_repeat": 207.276,
+    "historical": null
+  },
+  "survey_script_503_browser_test_records": {
+    "run_20261209T122029Z_bdd_architecture": 5,
+    "run_20261209T123324Z_bdd_architecture_repeat": 4,
+    "historical": 5
+  },
+  "ai_claims": [
+    {
+      "id": "AI-001",
+      "test_id": "SRCH-10",
+      "claim": "A third-party survey-script HTTP 503 caused the no-results check to fail.",
+      "evidence": "CURR-003, CURR-004, HIST-002",
+      "method": "Compare SRCH-10 JSON/JUnit outcomes and captured response metadata across both fresh runs.",
+      "status": "DISPROVED",
+      "confidence": "MEDIUM",
+      "verification": "The check passed in both fresh runs; Run 1 recorded the 503, while Run 2 did not. This disproves the claim as an explanation of a failure in these runs, not all possible indirect effects."
+    },
+    {
+      "id": "AI-002",
+      "test_id": "FIL-15",
+      "claim": "Filter pagination is the largest contributor to the slower second run.",
+      "evidence": "CURR-001, CURR-002, CURR-004",
+      "method": "Compare JUnit per-test durations and run-summary durations.",
+      "status": "CONFIRMED",
+      "confidence": "HIGH",
+      "verification": "FIL-15 increased by 37.499 seconds, the largest per-test increase and about 59.7% of the 62.839-second run-summary increase. This confirms contribution, not the underlying cause of the extra time."
+    },
+    {
+      "id": "AI-003",
+      "test_id": "SRCH-10",
+      "claim": "The historical no-results query was ignored and the page fell back to a catalogue.",
+      "evidence": "HIST-002, HIST-003, CURR-003",
+      "method": "Compare historical execution JSON and screenshot with the two current screenshots; inspect current feature input and assertion.",
+      "status": "PARTIALLY CONFIRMED",
+      "confidence": "MEDIUM",
+      "verification": "The historical screenshot visibly shows products while its JSON says passed, confirming an evidence/UI discrepancy. The current runs show the empty state for a different query; the underlying historical cause and locator behavior are unresolved."
+    },
+    {
+      "id": "AI-004",
+      "test_id": "SRCH-10 / FIL-15",
+      "claim": "Runtime variation demonstrates a one-off timing/network flake.",
+      "evidence": "CURR-001, CURR-002, CURR-004",
+      "method": "Compare same-selection JUnit outcomes, inputs, and elapsed times across two runs.",
+      "status": "INCONCLUSIVE",
+      "confidence": "LOW",
+      "verification": "All seven tests passed in both runs with the same feature inputs. Runtime changed, but there is no failed assertion or captured timing cause; two runs cannot establish or rule out intermittent behavior."
+    }
+  ],
+  "visualization_notes": {
+    "failure_categories": "No category distribution is inferable: the two current runs have zero test failures; historical aggregate failures are unavailable.",
+    "historical_pass_rate": "Only calculable for the five preserved execution JSON records, not the whole historical run."
+  },
+  "learning_exercise": {
+    "status": "SIMULATED — NOT OBSERVED IN EITHER RUN",
+    "method": "Append three hypothetical cases to each unchanged seven-pass run; do not overwrite or reinterpret actual results.",
+    "simulated_cases": [
+      {
+        "run": "Run 1",
+        "id": "SIM-R1-F-01",
+        "outcome": "FAIL",
+        "example": "SRCH-10 assertion finds product cards instead of the expected empty state.",
+        "verification": "Check the query, URL, locator counts, screenshot, trace, and response metadata. A failed assertion is not automatically an application root cause."
+      },
+      {
+        "run": "Run 1",
+        "id": "SIM-R1-S-01",
+        "outcome": "SKIP",
+        "example": "FIL-15 is skipped because a declared pagination fixture prerequisite is unavailable.",
+        "verification": "Record the explicit skip reason and confirm the prerequisite. A skip is neither a pass nor a failure."
+      },
+      {
+        "run": "Run 1",
+        "id": "SIM-R1-E-01",
+        "outcome": "ERROR",
+        "example": "The browser-page fixture raises during setup before the test body runs.",
+        "verification": "Inspect the setup traceback, browser launch/context logs, and environment. An execution error is distinct from an assertion failure."
+      },
+      {
+        "run": "Run 2",
+        "id": "SIM-R2-F-01",
+        "outcome": "FAIL",
+        "example": "FIL-14 assertion finds results inconsistent with the selected search and filter.",
+        "verification": "Check the selected filter values, resulting URL, visible result set, screenshot, and trace before attributing cause."
+      },
+      {
+        "run": "Run 2",
+        "id": "SIM-R2-S-01",
+        "outcome": "SKIP",
+        "example": "SRCH-01 is skipped because its documented test-data prerequisite is unavailable.",
+        "verification": "Confirm the precondition and retain the skip reason. Do not count this case as passing."
+      },
+      {
+        "run": "Run 2",
+        "id": "SIM-R2-E-01",
+        "outcome": "ERROR",
+        "example": "The search-page fixture raises while creating a browser context.",
+        "verification": "Inspect the fixture traceback and browser/environment logs. The test did not reach its assertion."
+      }
+    ],
+    "counts_per_illustrative_run": {
+      "passed": 7,
+      "failed": 1,
+      "skipped": 1,
+      "errors": 1,
+      "total": 10
+    },
+    "all_collected_outcome_percentages": {
+      "passed": 70.0,
+      "failed": 10.0,
+      "skipped": 10.0,
+      "errors": 10.0
+    },
+    "non_skipped_denominator": 9,
+    "non_skipped_pass_percent": 77.8,
+    "non_skipped_assertion_failure_percent": 11.1,
+    "non_skipped_execution_error_percent": 11.1,
+    "combined_unsuccessful_non_skipped_percent": 22.2
+  },
+  "historical_environment": {
+    "timestamp_utc": "2026-12-06T04:12:16.752840+00:00",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.8",
+    "run_id": "run_20261206T041216Z",
+    "headless": true,
+    "base_url": "https://www.rokomari.com"
+  }
+}

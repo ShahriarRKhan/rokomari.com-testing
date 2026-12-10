@@ -1,0 +1,27 @@
+{
+  "analysis_package_id": "run_20261209T123324Z_bdd_architecture_repeat",
+  "generated_at_utc": "2026-12-09T13:31:31.219996+00:00",
+  "project_path": "E:\\Varsity\\9th\\Gen ai\\lab\\Rokomari.com",
+  "test_module": "automation/tests/test_bdd_architecture.py",
+  "historical_run_id": "run_20261206T041216Z",
+  "current_run_ids": [
+    "run_20261209T122029Z_bdd_architecture",
+    "run_20261209T123324Z_bdd_architecture_repeat"
+  ],
+  "note": "This metadata describes report generation and references existing test runs; it is not evidence of a new test execution.",
+  "python_at_report_generation": "3.14.8",
+  "operating_system_at_report_generation": "Windows-11-10.0.26300-SP0",
+  "commit_at_report_generation": "3ac6048cbe204f43807076dfaaa17ae052ad43cf",
+  "working_tree_status_at_report_generation": [
+    "R  automation/docs/task3_agree_disagree_evaluation.md -> \"automation/docs/task 3 AI code review/task3_agree_disagree_evaluation.md\"",
+    "R  automation/docs/task3_ai_code_review_report.md -> \"automation/docs/task 3 AI code review/task3_ai_code_review_report.md\"",
+    "R  automation/docs/task3_ai_review_comments.md -> \"automation/docs/task 3 AI code review/task3_ai_review_comments.md\"",
+    "R  automation/docs/task3_ai_review_prompt.md -> \"automation/docs/task 3 AI code review/task3_ai_review_prompt.md\"",
+    "R  automation/docs/task3_before_after_evidence.md -> \"automation/docs/task 3 AI code review/task3_before_after_evidence.md\"",
+    "R  automation/docs/task3_repository_inspection.md -> \"automation/docs/task 3 AI code review/task3_repository_inspection.md\"",
+    "R  automation/docs/task3_test_the_test_proof.md -> \"automation/docs/task 3 AI code review/task3_test_the_test_proof.md\"",
+    "R  automation/docs/task3_three_changes.md -> \"automation/docs/task 3 AI code review/task3_three_changes.md\"",
+    "?? automation/evidence/task4/",
+    "?? docs/task4/"
+  ]
+}

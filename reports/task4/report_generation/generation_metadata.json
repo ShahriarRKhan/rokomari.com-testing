@@ -1,0 +1,26 @@
+{
+  "generated_at_utc": "2026-12-09T13:31:31.219996+00:00",
+  "generator": "reports\\task4\\report_generation\\build_task4_report.py",
+  "report": "reports\\task4\\ST421_Task4_Test_Result_Analysis_run_20261209T123324Z_bdd_architecture_repeat.docx",
+  "report_sha256": "2ff94bb51cc65ff089a96f269ec94bfb3b3d5eceb9c21b61952d4c47723ecec5",
+  "visualization_data": "reports\\task4\\visualizations\\visualization_data.json",
+  "visualization_files": [
+    "ai_claim_verification_status.png",
+    "evidence_traceability.png",
+    "execution_duration_comparison.png",
+    "failure_category_distribution.png",
+    "historical_no_results_evidence.png",
+    "pass_failure_rate.png",
+    "run_summary_comparison.png",
+    "simulated_outcomes_learning_exercise.png",
+    "test_outcome_transition.png"
+  ],
+  "docx_validation": {
+    "python_docx_reopen": "PASS",
+    "required_sections": "PASS",
+    "required_run_ids": "PASS",
+    "tables": 7,
+    "embedded_figures": 9,
+    "libreoffice_layout_render": "NOT AVAILABLE (soffice not installed)"
+  }
+}

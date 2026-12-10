@@ -1,0 +1,858 @@
+{
+  "analysis_package_id": "run_20261209T123324Z_bdd_architecture_repeat",
+  "generated_at_utc": "2026-12-09T13:31:31.219996+00:00",
+  "workspace_root": "E:\\Varsity\\9th\\Gen ai\\lab\\Rokomari.com",
+  "test_module": "automation/tests/test_bdd_architecture.py",
+  "historical_run_id": "run_20261206T041216Z",
+  "user_designated_current_runs": [
+    "run_20261209T122029Z_bdd_architecture",
+    "run_20261209T123324Z_bdd_architecture_repeat"
+  ],
+  "actual_fresh_test_execution_count": 2,
+  "pasted_prompt_exactly_one_execution_compliant": false,
+  "reason": "Two existing executions were supplied by the user. No test was rerun to prepare this report.",
+  "execution_metadata": [
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "working_directory": "E:\\Varsity\\9th\\Gen ai\\lab\\Rokomari.com\\automation",
+      "command": "Set-Location 'E:\\Varsity\\9th\\Gen ai\\lab\\Rokomari.com\\automation'; $env:RUN_ID='run_20261209T122029Z_bdd_architecture'; python -m pytest tests/test_bdd_architecture.py -q -o addopts= --html=\"E:\\Varsity\\9th\\Gen ai\\lab\\Rokomari.com\\automation\\evidence\\run_20261209T122029Z_bdd_architecture\\results\\pytest_report.html\" --self-contained-html --junitxml=\"E:\\Varsity\\9th\\Gen ai\\lab\\Rokomari.com\\automation\\evidence\\run_20261209T122029Z_bdd_architecture\\results\\junit.xml\" 2>&1 | Tee-Object -FilePath \"E:\\Varsity\\9th\\Gen ai\\lab\\Rokomari.com\\automation\\evidence\\run_20261209T122029Z_bdd_architecture\\logs\\pytest_console.log\"",
+      "pytest_junit_timestamp": "2026-12-09T18:20:39.086553+06:00",
+      "pytest_junit_duration_seconds": 143.211,
+      "summary_timestamp_utc": "2026-12-09T12:23:02.311509+00:00",
+      "summary_duration_seconds": 144.437,
+      "exit_code": 0,
+      "stdout_stderr": "Combined in logs/pytest_console.log; separate streams not captured.",
+      "process_start_end": "Exact wrapper start/end timestamps not captured; see JUnit timestamp and summary metadata.",
+      "python": "3.14.8",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "base_url": "https://www.rokomari.com",
+      "headless": true,
+      "browser_version": "NOT RECORDED",
+      "git_revision_at_execution": "NOT RECORDED",
+      "test_counts": {
+        "timestamp_utc": "2026-12-09T12:23:02.311509+00:00",
+        "run_id": "run_20261209T122029Z_bdd_architecture",
+        "target": "https://www.rokomari.com",
+        "target_mode": "live-public-non-state-changing",
+        "source_scenarios": 46,
+        "passed": 7,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "deselected": 0,
+        "total_collected": 7,
+        "duration_seconds": 144.437,
+        "environment": {
+          "headless": true,
+          "base_url": "https://www.rokomari.com"
+        },
+        "platform": "Windows-11-10.0.26300-SP0",
+        "python": "3.14.8"
+      },
+      "dependencies_at_report_generation": {
+        "pytest": "8.4.2",
+        "pytest-bdd": "8.1.0",
+        "pytest-html": "4.1.1",
+        "playwright": "1.57.0",
+        "python-docx": "1.2.0",
+        "Pillow": "13.0.0",
+        "note": "Versions checked while generating this report, not captured at test execution."
+      }
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "working_directory": "E:\\Varsity\\9th\\Gen ai\\lab\\Rokomari.com\\automation",
+      "command": "Set-Location 'E:\\Varsity\\9th\\Gen ai\\lab\\Rokomari.com\\automation'; $env:RUN_ID='run_20261209T123324Z_bdd_architecture_repeat'; python -m pytest tests/test_bdd_architecture.py -q -o addopts= --html=\"E:\\Varsity\\9th\\Gen ai\\lab\\Rokomari.com\\automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\results\\pytest_report.html\" --self-contained-html --junitxml=\"E:\\Varsity\\9th\\Gen ai\\lab\\Rokomari.com\\automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\results\\junit.xml\" 2>&1 | Tee-Object -FilePath \"E:\\Varsity\\9th\\Gen ai\\lab\\Rokomari.com\\automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\logs\\pytest_console.log\"",
+      "pytest_junit_timestamp": "2026-12-09T18:33:33.886737+06:00",
+      "pytest_junit_duration_seconds": 205.436,
+      "summary_timestamp_utc": "2026-12-09T12:36:59.335774+00:00",
+      "summary_duration_seconds": 207.276,
+      "exit_code": 0,
+      "stdout_stderr": "Combined in logs/pytest_console.log; separate streams not captured.",
+      "process_start_end": "Exact wrapper start/end timestamps not captured; see JUnit timestamp and summary metadata.",
+      "python": "3.14.8",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "base_url": "https://www.rokomari.com",
+      "headless": true,
+      "browser_version": "NOT RECORDED",
+      "git_revision_at_execution": "NOT RECORDED",
+      "test_counts": {
+        "timestamp_utc": "2026-12-09T12:36:59.335774+00:00",
+        "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+        "target": "https://www.rokomari.com",
+        "target_mode": "live-public-non-state-changing",
+        "source_scenarios": 46,
+        "passed": 7,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "deselected": 0,
+        "total_collected": 7,
+        "duration_seconds": 207.276,
+        "environment": {
+          "headless": true,
+          "base_url": "https://www.rokomari.com"
+        },
+        "platform": "Windows-11-10.0.26300-SP0",
+        "python": "3.14.8"
+      },
+      "dependencies_at_report_generation": {
+        "pytest": "8.4.2",
+        "pytest-bdd": "8.1.0",
+        "pytest-html": "4.1.1",
+        "playwright": "1.57.0",
+        "python-docx": "1.2.0",
+        "Pillow": "13.0.0",
+        "note": "Versions checked while generating this report, not captured at test execution."
+      }
+    }
+  ],
+  "current_checkout_at_generation": {
+    "commit": "3ac6048cbe204f43807076dfaaa17ae052ad43cf",
+    "working_tree_status_at_report_generation": [
+      "R  automation/docs/task3_agree_disagree_evaluation.md -> \"automation/docs/task 3 AI code review/task3_agree_disagree_evaluation.md\"",
+      "R  automation/docs/task3_ai_code_review_report.md -> \"automation/docs/task 3 AI code review/task3_ai_code_review_report.md\"",
+      "R  automation/docs/task3_ai_review_comments.md -> \"automation/docs/task 3 AI code review/task3_ai_review_comments.md\"",
+      "R  automation/docs/task3_ai_review_prompt.md -> \"automation/docs/task 3 AI code review/task3_ai_review_prompt.md\"",
+      "R  automation/docs/task3_before_after_evidence.md -> \"automation/docs/task 3 AI code review/task3_before_after_evidence.md\"",
+      "R  automation/docs/task3_repository_inspection.md -> \"automation/docs/task 3 AI code review/task3_repository_inspection.md\"",
+      "R  automation/docs/task3_test_the_test_proof.md -> \"automation/docs/task 3 AI code review/task3_test_the_test_proof.md\"",
+      "R  automation/docs/task3_three_changes.md -> \"automation/docs/task 3 AI code review/task3_three_changes.md\"",
+      "?? automation/evidence/task4/",
+      "?? docs/task4/"
+    ]
+  },
+  "historical_aggregate": {
+    "recorded_test_outcomes": 5,
+    "recorded_passes": 5,
+    "total_collected": null,
+    "failed": null,
+    "skipped": null,
+    "errors": null,
+    "duration_seconds": null,
+    "exit_code": null,
+    "ai_root_cause_analysis": "NOT AVAILABLE"
+  },
+  "evidence": [
+    {
+      "run_id": "run_20261206T041216Z",
+      "original_filename": "environment.json",
+      "stored_path": "automation\\evidence\\other runs\\run_20261206T041216Z\\run_metadata\\environment.json",
+      "type": "run_metadata",
+      "sha256": "fc12a1a7f2237c2d0ca40f2290e5d5257e5f0c1d8d4a92f87d2ab260578eb40f",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261206T041216Z",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter_execution.json",
+      "stored_path": "automation\\evidence\\other runs\\run_20261206T041216Z\\run_metadata\\tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter_execution.json",
+      "type": "run_metadata",
+      "sha256": "264c2deb22b7a085c51b07ca1207318905412cb94474efb20ef0b037d9783cd6",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261206T041216Z",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter_execution.json",
+      "stored_path": "automation\\evidence\\other runs\\run_20261206T041216Z\\run_metadata\\tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter_execution.json",
+      "type": "run_metadata",
+      "sha256": "5c9dd43803350f9d592fbbc3d6b32f78b7e913a292ac8f44f2afc9273e58d113",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261206T041216Z",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination_execution.json",
+      "stored_path": "automation\\evidence\\other runs\\run_20261206T041216Z\\run_metadata\\tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination_execution.json",
+      "type": "run_metadata",
+      "sha256": "3eb879b16749332fc6feda0178f158d48b3e183fa96a5716eef71392ae87e68d",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261206T041216Z",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title_execution.json",
+      "stored_path": "automation\\evidence\\other runs\\run_20261206T041216Z\\run_metadata\\tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title_execution.json",
+      "type": "run_metadata",
+      "sha256": "edf84516015fcc5fc7307ebae4338102a1f8dd573587ac2cbbef8fef9fead7d6",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261206T041216Z",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_10_no_results_execution.json",
+      "stored_path": "automation\\evidence\\other runs\\run_20261206T041216Z\\run_metadata\\tests_test_bdd_architecture_py__test_bdd_srch_10_no_results_execution.json",
+      "type": "run_metadata",
+      "sha256": "e0b17b5eab648d5568649df74fe7ffdb8fe32dd72b9f20418075bca800f4d616",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261206T041216Z",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter_final.png",
+      "stored_path": "automation\\evidence\\other runs\\run_20261206T041216Z\\screenshots\\tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter_final.png",
+      "type": "screenshots",
+      "sha256": "2aeaab26edbb4b9c2a6f77b4a66f19976f0fe84ad2b804a63ad01f54399b5b29",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261206T041216Z",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter_final.png",
+      "stored_path": "automation\\evidence\\other runs\\run_20261206T041216Z\\screenshots\\tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter_final.png",
+      "type": "screenshots",
+      "sha256": "65a66797bd183dcfd59a495742444be0663092b7ed1e0d6d7b0c1f4b4073c2c8",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261206T041216Z",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination_final.png",
+      "stored_path": "automation\\evidence\\other runs\\run_20261206T041216Z\\screenshots\\tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination_final.png",
+      "type": "screenshots",
+      "sha256": "3561cd4eb9fd7d02335adf61b849139d9620309b0d76f917eeb204cfa0dbd5d2",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261206T041216Z",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title_final.png",
+      "stored_path": "automation\\evidence\\other runs\\run_20261206T041216Z\\screenshots\\tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title_final.png",
+      "type": "screenshots",
+      "sha256": "882bd96b6b86b0851d38cd242b30ec33b83513face31b7317378faa30cc6101c",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261206T041216Z",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_10_no_results_final.png",
+      "stored_path": "automation\\evidence\\other runs\\run_20261206T041216Z\\screenshots\\tests_test_bdd_architecture_py__test_bdd_srch_10_no_results_final.png",
+      "type": "screenshots",
+      "sha256": "eb99636f1092fb6c8e70a3355a23b8b5030bdad3020cf09f2668f0db98a60fa5",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261206T041216Z",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter.zip",
+      "stored_path": "automation\\evidence\\other runs\\run_20261206T041216Z\\traces\\tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter.zip",
+      "type": "traces",
+      "sha256": "2901cf6d8efe2b954a39ccbc4362039506f3a3b5ecaf1fe56173d1c8024e46a0",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261206T041216Z",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter.zip",
+      "stored_path": "automation\\evidence\\other runs\\run_20261206T041216Z\\traces\\tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter.zip",
+      "type": "traces",
+      "sha256": "b735b810b11f1594f440f888ed856ac04d38ffddae561bace937d9665ec8ccd9",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261206T041216Z",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination.zip",
+      "stored_path": "automation\\evidence\\other runs\\run_20261206T041216Z\\traces\\tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination.zip",
+      "type": "traces",
+      "sha256": "70cb270d25c5e2dca27c877390fbfb04231c0a366730338704f12d7d40946b59",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261206T041216Z",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title.zip",
+      "stored_path": "automation\\evidence\\other runs\\run_20261206T041216Z\\traces\\tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title.zip",
+      "type": "traces",
+      "sha256": "854e65866cd4caa7bc752415cd5cfd431f0d280ba147787f1d41b00a19c2ac39",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261206T041216Z",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_10_no_results.zip",
+      "stored_path": "automation\\evidence\\other runs\\run_20261206T041216Z\\traces\\tests_test_bdd_architecture_py__test_bdd_srch_10_no_results.zip",
+      "type": "traces",
+      "sha256": "478e9acbfb7399c7545aae54485ee150cdc0219cc6540ff53c9e1cc7916eecf2",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "pytest_console.log",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\logs\\pytest_console.log",
+      "type": "logs",
+      "sha256": "0ffd860abba10ddc8eb0dedce24a330ebcc3d0ce956ea9f5b4047941d0456ab8",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter.log",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\logs\\tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter.log",
+      "type": "logs",
+      "sha256": "fd8fe9490be06fea484b325faf96328666c2044a9fdcc2daf5bc855dc1e9f51c",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter.log",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\logs\\tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter.log",
+      "type": "logs",
+      "sha256": "87a827ea65790a9abbc497105edb7ed10f8f9fb2cde47b163906d8b983eccd48",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination.log",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\logs\\tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination.log",
+      "type": "logs",
+      "sha256": "112fcafbaf2f09ddb4f57e2c539eaa284b6622d2a72417fc23d1e893e57886a6",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title.log",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\logs\\tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title.log",
+      "type": "logs",
+      "sha256": "95c84f17e8a6ecb5122f39db0ec361f4c5992b2aa292db7c50af0712b419d2a5",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_10_no_results.log",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\logs\\tests_test_bdd_architecture_py__test_bdd_srch_10_no_results.log",
+      "type": "logs",
+      "sha256": "c0591c83b4bb156dc462451dad8a6243186c4cf1e66c067dfd8b43ff04896928",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "junit.xml",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\results\\junit.xml",
+      "type": "results",
+      "sha256": "77c1e4f4a2eefd38915740de0b72559211922f6ebfc7b6a75ce1b45d794db5fb",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "pytest_report.html",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\results\\pytest_report.html",
+      "type": "results",
+      "sha256": "0f004c6cad687eefe52fdd58136a3461dc3f45c61b2f49a12d6b779eac539ba1",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "summary.json",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\results\\summary.json",
+      "type": "results",
+      "sha256": "46f316c915cd6c17a7365006778a2832fdc7f20858e81c9db13b414ddae818a0",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "pytest_exit_code.txt",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\results\\pytest_exit_code.txt",
+      "type": "results",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "environment.json",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\run_metadata\\environment.json",
+      "type": "run_metadata",
+      "sha256": "34607f80ebacc7ba76c50d12ca3531f197c63180e3dd6f3015e5d26160632dc3",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter_execution.json",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\run_metadata\\tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter_execution.json",
+      "type": "run_metadata",
+      "sha256": "264c2deb22b7a085c51b07ca1207318905412cb94474efb20ef0b037d9783cd6",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter_execution.json",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\run_metadata\\tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter_execution.json",
+      "type": "run_metadata",
+      "sha256": "29149961deb62f8fe4ebc8eaba78f1733be3d7652a0d69ae3e962202aa36f434",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination_execution.json",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\run_metadata\\tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination_execution.json",
+      "type": "run_metadata",
+      "sha256": "3eb879b16749332fc6feda0178f158d48b3e183fa96a5716eef71392ae87e68d",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title_execution.json",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\run_metadata\\tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title_execution.json",
+      "type": "run_metadata",
+      "sha256": "edf84516015fcc5fc7307ebae4338102a1f8dd573587ac2cbbef8fef9fead7d6",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_10_no_results_execution.json",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\run_metadata\\tests_test_bdd_architecture_py__test_bdd_srch_10_no_results_execution.json",
+      "type": "run_metadata",
+      "sha256": "af6002e544d86cb4fdd73ef3194185f80881555b130cc97bcb4519605a7f2700",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter_final.png",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\screenshots\\tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter_final.png",
+      "type": "screenshots",
+      "sha256": "e243263ef75ea44a3332d0d247f650e90aae739a0f6088a977ec40c978731d57",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter_final.png",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\screenshots\\tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter_final.png",
+      "type": "screenshots",
+      "sha256": "05b31a2e33577d70e3683ba8d1d53ec9c46070b00c3be1c6b0e46ad3eaae3417",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination_final.png",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\screenshots\\tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination_final.png",
+      "type": "screenshots",
+      "sha256": "cce14c52cde668b9f212a902221b6a8628a720db8528d42d557b5988ed68f917",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title_final.png",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\screenshots\\tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title_final.png",
+      "type": "screenshots",
+      "sha256": "a09eb94a34387df79dbfac03d916392f49bfa20cbfc4416846eb29598dbc1b1f",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_10_no_results_final.png",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\screenshots\\tests_test_bdd_architecture_py__test_bdd_srch_10_no_results_final.png",
+      "type": "screenshots",
+      "sha256": "1a1332587ff89073bd380e1c326538f638561d127f770d9f2b93b3fcf9d7cc1a",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter.zip",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\traces\\tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter.zip",
+      "type": "traces",
+      "sha256": "ba286ab87d053809e5c9143c61b81002854dfab5eb6011ddb5c87e2e32d4f5f0",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter.zip",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\traces\\tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter.zip",
+      "type": "traces",
+      "sha256": "c7bde88be7bd4d3f317521670e72a038f05faed23004b538ec2134a8390723a4",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination.zip",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\traces\\tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination.zip",
+      "type": "traces",
+      "sha256": "7eccc1dc52bf0c35fd4c3fd9e59aa8d6c20d171fcb81f8468c2c65a3808b124e",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title.zip",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\traces\\tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title.zip",
+      "type": "traces",
+      "sha256": "eb845d8328ae03a030b2b06f93cada634028fa3556897af87c4cbfd2b903c85b",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_10_no_results.zip",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\traces\\tests_test_bdd_architecture_py__test_bdd_srch_10_no_results.zip",
+      "type": "traces",
+      "sha256": "c36df4a385ed3cec7eee162983e5d5592b2a1c4e9e13955fd6339fa9b0046913",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T122029Z_bdd_architecture",
+      "original_filename": "run_summary.md",
+      "stored_path": "automation\\evidence\\run_20261209T122029Z_bdd_architecture\\run_summary.md",
+      "type": "run_20261209T122029Z_bdd_architecture",
+      "sha256": "965a45e255e7b3a40e8511256a55af1170b882b7c5f8d1c3573fea978c7de469",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "pytest_console.log",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\logs\\pytest_console.log",
+      "type": "logs",
+      "sha256": "771f8a032a216c2a4ef19444bac1988a8546c1d4e056b5d46d52d77f2a309f23",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter.log",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\logs\\tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter.log",
+      "type": "logs",
+      "sha256": "fd8fe9490be06fea484b325faf96328666c2044a9fdcc2daf5bc855dc1e9f51c",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter.log",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\logs\\tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter.log",
+      "type": "logs",
+      "sha256": "87a827ea65790a9abbc497105edb7ed10f8f9fb2cde47b163906d8b983eccd48",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination.log",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\logs\\tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination.log",
+      "type": "logs",
+      "sha256": "112fcafbaf2f09ddb4f57e2c539eaa284b6622d2a72417fc23d1e893e57886a6",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title.log",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\logs\\tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title.log",
+      "type": "logs",
+      "sha256": "95c84f17e8a6ecb5122f39db0ec361f4c5992b2aa292db7c50af0712b419d2a5",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_10_no_results.log",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\logs\\tests_test_bdd_architecture_py__test_bdd_srch_10_no_results.log",
+      "type": "logs",
+      "sha256": "a2a3936cfea180442f4f57d725f5b4b0f75597abf932127de95b179fd6406091",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "junit.xml",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\results\\junit.xml",
+      "type": "results",
+      "sha256": "d86bb288edc719934a7843cc8cb0b4bec5547b8a82c5fba858c5cd545f47621f",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "pytest_report.html",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\results\\pytest_report.html",
+      "type": "results",
+      "sha256": "b7d145466c88de03b66b87af823d853d1b3fad19a581ca6134b38a3fae5a9bf9",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "summary.json",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\results\\summary.json",
+      "type": "results",
+      "sha256": "3e5f476d98cc72c4afcd13d387feb6450c8040682b5f468d9b4ca4b25be12b9c",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "pytest_exit_code.txt",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\results\\pytest_exit_code.txt",
+      "type": "results",
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "environment.json",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\run_metadata\\environment.json",
+      "type": "run_metadata",
+      "sha256": "621d749d29914f0b2d9b051982ff5adcabbe2c09dfe5e323a95f135aa9a40260",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter_execution.json",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\run_metadata\\tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter_execution.json",
+      "type": "run_metadata",
+      "sha256": "264c2deb22b7a085c51b07ca1207318905412cb94474efb20ef0b037d9783cd6",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter_execution.json",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\run_metadata\\tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter_execution.json",
+      "type": "run_metadata",
+      "sha256": "88c6c0bcea30652ac16f96ae94b4a99e4bae78e4b3ab26d866ea3c5a48c9c983",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination_execution.json",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\run_metadata\\tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination_execution.json",
+      "type": "run_metadata",
+      "sha256": "3eb879b16749332fc6feda0178f158d48b3e183fa96a5716eef71392ae87e68d",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title_execution.json",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\run_metadata\\tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title_execution.json",
+      "type": "run_metadata",
+      "sha256": "edf84516015fcc5fc7307ebae4338102a1f8dd573587ac2cbbef8fef9fead7d6",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_10_no_results_execution.json",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\run_metadata\\tests_test_bdd_architecture_py__test_bdd_srch_10_no_results_execution.json",
+      "type": "run_metadata",
+      "sha256": "d603b696ff0b58dce3996c14da89f9ef79423c339f57d41d6d95fa29cc8497da",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter_final.png",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\screenshots\\tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter_final.png",
+      "type": "screenshots",
+      "sha256": "494dc25781ea30eb0700d94e0079ff66dfb9a4246b91f0e07ebbdccb1ed00999",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter_final.png",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\screenshots\\tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter_final.png",
+      "type": "screenshots",
+      "sha256": "77519cb494fa2654a67ba6cc160554db528d588ceebeae3f98d30eecc6df17a4",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination_final.png",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\screenshots\\tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination_final.png",
+      "type": "screenshots",
+      "sha256": "ea76b4897d969463b199586056d723abfea7b001172948488aee01cd273fd9ff",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title_final.png",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\screenshots\\tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title_final.png",
+      "type": "screenshots",
+      "sha256": "36cd425f09e92ec558c4bd210b277bffbbffc9fab07816ea5210575119ce41f7",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_10_no_results_final.png",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\screenshots\\tests_test_bdd_architecture_py__test_bdd_srch_10_no_results_final.png",
+      "type": "screenshots",
+      "sha256": "c8b21590050432db836a819ccaa2d94d56204a9f7818d8bf24db52be6a6182e7",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter.zip",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\traces\\tests_test_bdd_architecture_py__test_bdd_fil_01_author_filter.zip",
+      "type": "traces",
+      "sha256": "560995c82661038240a193cef89926b4ccb4b470d1685eef0e23f09039856e05",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter.zip",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\traces\\tests_test_bdd_architecture_py__test_bdd_fil_14_search_filter.zip",
+      "type": "traces",
+      "sha256": "83d90dcc08e5f0a685b94f5ea47bb8d201a38511d1dacd9ac401d93a9b443533",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination.zip",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\traces\\tests_test_bdd_architecture_py__test_bdd_fil_15_filter_pagination.zip",
+      "type": "traces",
+      "sha256": "7e2fe27a8d9bb2d35a6d44dc3b9577f3a8b17db9fe05d1dcddabb8c6459aed50",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title.zip",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\traces\\tests_test_bdd_architecture_py__test_bdd_srch_01_exact_title.zip",
+      "type": "traces",
+      "sha256": "00e50768c4d58fa1ccfc66348ea8611e27a899e30d1c28e716e37188c6f75756",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "tests_test_bdd_architecture_py__test_bdd_srch_10_no_results.zip",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\traces\\tests_test_bdd_architecture_py__test_bdd_srch_10_no_results.zip",
+      "type": "traces",
+      "sha256": "397a8678f44b422c886fb59c7ce9e5b9e76d02ac1ce13f512bc81249cf254844",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "run_summary.md",
+      "stored_path": "automation\\evidence\\run_20261209T123324Z_bdd_architecture_repeat\\run_summary.md",
+      "type": "run_20261209T123324Z_bdd_architecture_repeat",
+      "sha256": "03ac02226b2d907ce790e4f4f9251eaa4103be5932865957d10df41f10154e21",
+      "collection_time": "See source metadata; exact per-file collection time not always recorded"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "ai_claim_verification.md",
+      "stored_path": "docs\\task4\\ai_claim_verification.md",
+      "type": "generated_analysis",
+      "sha256": "9135dbcf26e1b5e9cc7ff628b39d7bf2cf45f11a99b201095dd25d1da2960029",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "ai_root_cause_analysis.md",
+      "stored_path": "docs\\task4\\ai_root_cause_analysis.md",
+      "type": "generated_analysis",
+      "sha256": "1165364c92af7ee6f0891b8e7625195fb3083f804a65d47078dd9eb2e8460bde",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "evidence_traceability_matrix.md",
+      "stored_path": "docs\\task4\\evidence_traceability_matrix.md",
+      "type": "generated_analysis",
+      "sha256": "52ce3d23353dd2c0f38d0a5b060461ef42720cc51dd5f0a02af2a7e86c26cdef",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "project_and_historical_run_inspection.md",
+      "stored_path": "docs\\task4\\project_and_historical_run_inspection.md",
+      "type": "generated_analysis",
+      "sha256": "6d915195e897075cbf9f09e46a68526c136404c73b7ed121a9a18ad4445f0069",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "source_and_environment_difference_analysis.md",
+      "stored_path": "docs\\task4\\source_and_environment_difference_analysis.md",
+      "type": "generated_analysis",
+      "sha256": "a7d37c0b808b5627fd0b4988996e6ad71714a9bfe6104d8d0e2a700a19b283bf",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "two_run_results_comparison.md",
+      "stored_path": "docs\\task4\\two_run_results_comparison.md",
+      "type": "generated_analysis",
+      "sha256": "528591e74609dbaaf705f1e255982b6866469b36de693122f387604df9aa65e5",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "visualization_analysis.md",
+      "stored_path": "docs\\task4\\visualization_analysis.md",
+      "type": "generated_analysis",
+      "sha256": "2062e6c8fb00bc2832e6ecf467b1040b30a163f5ed3622fee977c01d765ff90b",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "ai_claim_verification_status.png",
+      "stored_path": "reports\\task4\\visualizations\\ai_claim_verification_status.png",
+      "type": "generated_analysis",
+      "sha256": "2aa85c2be7144432bb6b514e051c4ed1cd27279ea8394211441d653aab4d84a8",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "evidence_traceability.png",
+      "stored_path": "reports\\task4\\visualizations\\evidence_traceability.png",
+      "type": "generated_analysis",
+      "sha256": "4ee13687dbc8f41980870c0be5a8dd9787440df73940147bd2fa9fe2b0935b85",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "execution_duration_comparison.png",
+      "stored_path": "reports\\task4\\visualizations\\execution_duration_comparison.png",
+      "type": "generated_analysis",
+      "sha256": "4dfc72a21814d296cf072ad5bcb5e05e7f132dae4df8b0307126950844e1b27d",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "failure_category_distribution.png",
+      "stored_path": "reports\\task4\\visualizations\\failure_category_distribution.png",
+      "type": "generated_analysis",
+      "sha256": "df60a0740ea5d18cd81b6ce7392c373e73743986926e063e1f3dbce61cf0ac4b",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "historical_no_results_evidence.png",
+      "stored_path": "reports\\task4\\visualizations\\historical_no_results_evidence.png",
+      "type": "generated_analysis",
+      "sha256": "baa81ccfd2eafa8b9d18f1752958d236ef06d3b53d96d017aa80d38ea5061951",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "pass_failure_rate.png",
+      "stored_path": "reports\\task4\\visualizations\\pass_failure_rate.png",
+      "type": "generated_analysis",
+      "sha256": "00820c5fa6b34b0204fabe58b51a79a091c7693b8ff7bd90626969122e89159d",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "run_summary_comparison.png",
+      "stored_path": "reports\\task4\\visualizations\\run_summary_comparison.png",
+      "type": "generated_analysis",
+      "sha256": "a47ab390570f28a86c4a06f80501eec561e037b9e1ad8514e7fe74e2e512478e",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "simulated_outcomes_learning_exercise.png",
+      "stored_path": "reports\\task4\\visualizations\\simulated_outcomes_learning_exercise.png",
+      "type": "generated_analysis",
+      "sha256": "58f9a786eb724b8eb29bad1a68da50e94115f25d36963bf7310d964a31663210",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "test_outcome_transition.png",
+      "stored_path": "reports\\task4\\visualizations\\test_outcome_transition.png",
+      "type": "generated_analysis",
+      "sha256": "f11ca45bfe6f86fabb515a4596efe98318348077af82961f34267bfb03017c88",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "visualization_data.json",
+      "stored_path": "reports\\task4\\visualizations\\visualization_data.json",
+      "type": "generated_analysis",
+      "sha256": "14c7e12ab2c114ab5cd60455f8c1c9e661008df2578dade60db8fcbdaf7ef3c2",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "ST421_Task4_Test_Result_Analysis_run_20261209T123324Z_bdd_architecture_repeat.docx",
+      "stored_path": "reports\\task4\\ST421_Task4_Test_Result_Analysis_run_20261209T123324Z_bdd_architecture_repeat.docx",
+      "type": "generated_analysis",
+      "sha256": "2ff94bb51cc65ff089a96f269ec94bfb3b3d5eceb9c21b61952d4c47723ecec5",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "ST421_Task4_Test_Result_Analysis_run_20261209T123324Z_bdd_architecture_repeat.md",
+      "stored_path": "reports\\task4\\ST421_Task4_Test_Result_Analysis_run_20261209T123324Z_bdd_architecture_repeat.md",
+      "type": "generated_analysis",
+      "sha256": "437f31c4f5e1fb9b4dbc606e12d75df23c2f72226aa405fbc20b3d2f3c174c8c",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    },
+    {
+      "run_id": "run_20261209T123324Z_bdd_architecture_repeat",
+      "original_filename": "build_task4_report.py",
+      "stored_path": "reports\\task4\\report_generation\\build_task4_report.py",
+      "type": "generated_analysis",
+      "sha256": "6d26bcfd0f127d09a2a7ce3294d36d2bd001c64dadbf4d935c709911c5938b98",
+      "collection_time": "2026-12-09T13:31:31.219996+00:00"
+    }
+  ]
+}
