@@ -1,0 +1,10 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796950342195,427,HTTP Request 02- Search Books,200,OK,TG_Browsing_Workload 1-1,text,true,,526820,301,1,1,https://www.rokomari.com/search?utm_source=chatgpt.com&term=Python+Programming&search_type=ALL&page=1&dt=n,361,0,133
+1796950345640,454,HTTP-01 Homepage,200,OK,TG_Browsing_Workload 1-1,text,true,,2174358,292,1,1,https://www.rokomari.com/,244,0,0
+1796950349097,222,HTTP-03 Product Details,200,OK,TG_Browsing_Workload 1-1,text,true,,234617,320,1,1,https://www.rokomari.com/book/104681/software-testing,168,0,0
+1796950352322,217,HTTP Request 02- Search Books,200,OK,TG_Browsing_Workload 1-1,text,true,,526601,373,1,1,https://www.rokomari.com/search?utm_source=chatgpt.com&term=Python+Programming&search_type=ALL&page=1&dt=n,154,0,0
+1796950355542,451,HTTP-01 Homepage,200,OK,TG_Browsing_Workload 1-1,text,true,,2192207,292,1,1,https://www.rokomari.com/,236,0,0
+1796950358995,236,HTTP-03 Product Details,200,OK,TG_Browsing_Workload 1-1,text,true,,234625,320,1,1,https://www.rokomari.com/book/104681/software-testing,183,0,0
+1796950362234,218,HTTP Request 02- Search Books,200,OK,TG_Browsing_Workload 1-1,text,true,,526593,373,1,1,https://www.rokomari.com/search?utm_source=chatgpt.com&term=Python+Programming&search_type=ALL&page=1&dt=n,150,0,0
+1796950365456,417,HTTP-01 Homepage,200,OK,TG_Browsing_Workload 1-1,text,true,,2164350,292,1,1,https://www.rokomari.com/,219,0,0
+1796950368874,225,HTTP-03 Product Details,200,OK,TG_Browsing_Workload 1-1,text,true,,234610,320,1,1,https://www.rokomari.com/book/104681/software-testing,174,0,0

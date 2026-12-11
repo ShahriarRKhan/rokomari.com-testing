@@ -4,3 +4,8 @@ __pycache__/
 *.py[cod]
 reports/
 evidence/run_*
+Security Reports ZAP/*.session
+Security Reports ZAP/*.session.data
+Security Reports ZAP/*.session.lobs
+Security Reports ZAP/*.session.properties
+Security Reports ZAP/*.session.script
