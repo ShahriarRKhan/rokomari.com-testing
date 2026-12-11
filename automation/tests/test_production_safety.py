@@ -17,7 +17,7 @@ def test_default_safety_policy_blocks_mutating_modes():
 @pytest.mark.parametrize(
     ("url", "blocked"),
     [
-        ("https://www.rokomari.com/", True),
+        ("https://www.rokomari.com/", False),
         ("https://www.rokomari.com/search?term=Himu", False),
         ("https://www.rokomari.com/book", False),
         ("https://www.rokomari.com/login", True),

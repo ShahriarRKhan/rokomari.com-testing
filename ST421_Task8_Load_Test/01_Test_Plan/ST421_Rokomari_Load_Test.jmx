@@ -22,17 +22,17 @@
           <collectionProp name="Arguments.arguments">
             <elementProp name="TARGET_PROTOCOL" elementType="Argument">
               <stringProp name="Argument.name">TARGET_PROTOCOL</stringProp>
-              <stringProp name="Argument.value">http</stringProp>
+              <stringProp name="Argument.value">https</stringProp>
               <stringProp name="Argument.metadata">=</stringProp>
             </elementProp>
             <elementProp name="TARGET_HOST" elementType="Argument">
               <stringProp name="Argument.name">TARGET_HOST</stringProp>
-              <stringProp name="Argument.value">	127.0.0.1</stringProp>
+              <stringProp name="Argument.value">www.rokomari.com</stringProp>
               <stringProp name="Argument.metadata">=</stringProp>
             </elementProp>
             <elementProp name="TARGET_PORT" elementType="Argument">
               <stringProp name="Argument.name">TARGET_PORT</stringProp>
-              <stringProp name="Argument.value">	8000</stringProp>
+              <stringProp name="Argument.value">443</stringProp>
               <stringProp name="Argument.metadata">=</stringProp>
             </elementProp>
             <elementProp name="HOME_PATH" elementType="Argument">
@@ -308,7 +308,7 @@
               <connectTime>true</connectTime>
             </value>
           </objProp>
-          <stringProp name="filename">E:\Varsity\9th\Gen ai\lab\Rokomari.com\ ST421_Task8_Load_Test\02_Raw_Results\ run_20261211_01\results.jtl</stringProp>
+          <stringProp name="filename">E:\Varsity\9th\Gen ai\lab\Rokomari.com\ST421_Task8_Load_Test\02_Raw_Results\run_20261211_01\results.jtl</stringProp>
         </ResultCollector>
         <hashTree/>
       </hashTree>

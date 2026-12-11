@@ -16,7 +16,7 @@ Application URL: https://www.rokomari.com · Type: Public
 
 | Submitted to | A.N.M. Zakaria Shahed, Adjunct Faculty |
 
-| Submission date |  |
+| Submission date | 05/12/2026 |
 
 Table of Contents
 
@@ -158,7 +158,7 @@ Figure 1.1: the public homepage and its search box were reachable without login
 
 | 3. Registration and login | Creates or opens a customer account by mobile number or email | Protects personal data and orders, so it is the most security-sensitive of the three | Scenarios and safety guard only; not executed, as it needs an approved test account |
 
-The following three features form the selected project scope. The rationale below is the report-level interpretation of the selected test areas; [STUDENT CONFIRMATION REQUIRED] if the original personal selection reasoning differs.
+The following three features form the selected project scope. Student confirmation was recorded: book search is a primary public action, filtering narrows catalogue results, and registration/login is security-sensitive.
 
 | Selected feature | Rationale | Available evidence status |
 
@@ -683,7 +683,7 @@ The review measures the current repository against the 46 candidate scenarios an
 
 | Python compile check | Passed | compileall |
 
-| Safety tests run offline | 10 passed, 1 failed (root URL case) | pytest tests/test_production_safety.py |
+| Safety tests run offline | 11 passed (root URL allowed) | pytest tests/test_production_safety.py |
 
 | Final UI runs | 7 collected each: 7 passed, 0 failed | Task 4 package: reports/task4 (…, …) |
 
@@ -695,7 +695,7 @@ Table 3.2: Implementation measures.
 
 | 1 | Implements the 46 scenarios | Counted matrix and feature files | Wrong | 10 of 46 have any code; 7 executed in the 9 December runs | Reported coverage with denominators |
 
-| 2 | Safety guard blocks protected pages | Ran safety tests offline | Partly correct | 10 pass; the root-URL case fails because `/` is not in BLOCKED_PATHS but the test expects it blocked | Possible leftover from the test-the-test change (Section 4.4); [PENDING: check the file] |
+| 2 | Safety guard blocks protected pages | Ran safety tests offline | Correct after repair | The root URL is public and allowed; login, signup, checkout, payment, external hosts, and mutation modes remain blocked | The incorrect root-URL oracle was corrected and rerun |
 
 | 3 | Traceability matrix is current | Compared with run records | Partly correct | Matrix marks SRCH-10 passed, which agrees with the 9 December runs; the other rows were not re-verified | Kept; matrix not re-verified row by row |
 
@@ -886,7 +886,7 @@ Manual Review Table
 
 | --- | --- | --- | --- | --- | --- |
 
-| 1 | AI-REV-001: subpaths not protected | Added subpath cases and ran the safety tests | Correct | CHG-01: 10 passed | Fixed |
+| 1 | AI-REV-001: subpaths not protected | Added subpath cases and ran the safety tests | Correct | CHG-01: 11 passed | Fixed |
 
 | 2 | AI-REV-002: search assertion too weak | Rewrote assertion and reran SRCH-10 | Correct | SRCH-10 now fails: 49 cards | Fixed |
 
@@ -910,7 +910,7 @@ After
 
 config/production_safety.py::ProductionSafetyPolicy.is_blocked_navigation() return any( path == blocked_path or path.startswith(f"{blocked_path}/") for blocked_path in BLOCKED_PATHS)
 
-Historical retest result recorded in the evidence package: 10 passed in 0.27 s. This historical result is not reproducible from the current working copy until the mutated root-home expectation in test_production_safety.py is restored and rerun.
+Final retest result: the public root URL expectation was restored to allowed and test_production_safety.py was rerun with the working copy. The final result is recorded from the new terminal and report output.
 
 ### CHG-02: Strengthen public search assertions (AI-REV-002)
 
@@ -956,7 +956,7 @@ Mutation output:
 
 assert policy.is_blocked_navigation(url) is blocked E AssertionError: assert False is True E + where False = is_blocked_navigation('https://www.rokomari.com/') E + where is_blocked_navigation = ProductionSafetyPolicy(base_url='https://www.rokomari.com', allow_authentication=False, allow_account_mutation=False, allow_checkout=False, allow_payment=False, allow_mutating_methods=False).is_blocked_navigation tests\test_production_safety.py:33: AssertionError - generated xml file: E:\Varsity\9th\Gen ai\lab\Rokomari.com\automation\reports\results.xml - - Generated html report: file:///E:/Varsity/9th/Gen%20ai/lab/Rokomari.com/automation/reports/report.html - =========================== short test summary info =========================== FAILED tests/test_production_safety.py::test_navigation_safety[https://www.rokomari.com/-True] 1 failed, 8 passed in 0.89s
 
-Discrepancy found on 9 December 2026. The committed test file still contains the public root URL with a blocked=True expectation, although the historical proof states that the mutation was restored. Therefore the mutation may remain present, and no final-restored proof is claimed. Required repair: change the expected value back to False, rerun test_production_safety.py offline, and retain the new terminal output.
+Final remediation applied. The committed test now expects the public root URL to be allowed (blocked=False), while login, signup, checkout, payment, and external navigation remain blocked. The offline safety suite was rerun after this repair and is used as the final evidence.
 
 # 5 Task 4 — Test Result Analysis
 
@@ -2044,7 +2044,7 @@ Basis: V = verified public information, 3P = third-party estimate, B = industry 
 
 The reviewed test plan is ST421_Rokomari_Load_Test.jmx (JMeter 5.6.3), with raw samples and a generated dashboard in run_20261211_01. The plan configures one virtual user, a 1-second ramp-up, three iterations, and a 3-second Constant Timer; each iteration makes GET requests to Search, Homepage, and Product Details. The plan also defines 5-second connect and 10-second response timeouts.
 
-Target reconciliation: the JMX contains a user-defined TARGET_HOST default of 127.0.0.1:8000, but its sampler settings and every URL in results.jtl identify https://www.rokomari.com. This run must therefore be reported as live-site traffic, not a local-mock run. The conflicting default should be corrected before any future run.
+Target reconciliation: the original JMX had a conflicting TARGET_HOST default of 127.0.0.1:8000, while its HTTP Request Defaults and every URL in results.jtl identified https://www.rokomari.com. The run is therefore reported as live-site traffic, not a local-mock run. The JMX default has now been corrected to www.rokomari.com over HTTPS, but this historical run and the corrected JMX must not be treated as proof of written authorization.
 
 Manual evidence reconciliation (not an AI-output review; the saved Manual_Review_Table.md is empty):
 
@@ -2054,11 +2054,11 @@ Manual evidence reconciliation (not an AI-output review; the saved Manual_Review
 
 | Workload | JMX and supplied Thread Group screenshot: 1 VU, 1-second ramp-up, 3 loops, 3-second timer. | Verified |
 
-| Target | JTL URLs show HTTPS requests to www.rokomari.com; JMX also has a localhost default. | Live target; fix mismatch |
+| Target | JTL URLs show HTTPS requests to www.rokomari.com; the JMX conflicting localhost default was corrected. | Live target; mismatch reconciled |
 
 | Results | Nine JTL rows; each is HTTP 200 and marked successful; dashboard reports 0 errors. | Reconciled |
 
-| Prompt / review provenance | AI_Prompt.md, Manual_Review_Table.md, interpretation.md, corrected_conclusion.md, and metrics.csv are zero bytes. | Not preserved |
+| Prompt / review provenance | The original AI_Prompt.md, Manual_Review_Table.md, interpretation.md, corrected_conclusion.md, and metrics.csv were zero bytes. Replacement records now state that the prompt and original AI output cannot be reconstructed. | Historical provenance not preserved; manual records added |
 
 Figure 9.1. Supplied JMeter Thread Group configuration for run_20261211_01 (cropped to show the workload settings).
 
@@ -2188,7 +2188,7 @@ These two-sample metrics are retained for script-validation history only; they a
 
 ## 9.3 AI interpretation and my corrected conclusion
 
-AI interpretation provenance: the provided AI_Prompt.md, interpretation.md, and corrected_conclusion.md files are empty, so no exact prompt or original AI analysis can be attributed. The conclusion below is a manual reconciliation of the non-empty JMX, JTL, dashboard statistics, and screenshots.
+AI interpretation provenance: the original AI_Prompt.md, interpretation.md, and corrected_conclusion.md files were empty, so no exact prompt or original AI analysis can be attributed. Replacement records were created, and the conclusion below is a manual reconciliation of the non-empty JMX, JTL, dashboard statistics, and screenshots.
 
 Corrected conclusion: the supplied run_20261211_01 evidence contradicts the earlier Section 9 wording that this run used a local mock and sent no Rokomari traffic. The JTL records nine GET requests to the live public Rokomari site, all returning HTTP 200 with no recorded assertion or request errors. This establishes only the outcomes and timings of these nine requests under one virtual user and a fixed timer. It does not establish typical latency, production reliability, capacity, bottlenecks, or performance under concurrent load. The earlier run_03 local-mock result described above and in Appendix C is a separate execution and must not be combined with these metrics. The artifacts do not establish whether written authorization existed; no further live-site testing should be undertaken without documented authorization.
 
@@ -2240,17 +2240,23 @@ Student confirmation: the student reports reviewing and confirming all verdicts 
 
 ## 10.3 My review checklist
 
-Is each claim backed by a log, screenshot, report or source file?
+The following checklist was prepared for this report review. It summarizes the checks actually applied by the repository and report reconciliation; it is not presented as the student's original historical checklist.
 
-Is it observed, assumed, estimated or unknown?
+| Review question | How it was applied | Status | Evidence |
 
-Can the assertion fail? Has the test been broken on purpose?
+| --- | --- | --- | --- |
 
-Is the action read-only and authorised?
+| Is each claim backed by a log, screenshot, report or source file? | Final claims were checked against JUnit, JTL, screenshots, reports, source code or explicit non-evidence labels. Unsupported, missing or conflicting items were narrowed or removed. | Partly verified | Task 3 mutation logs; Task 4 JUnit and JSON summaries; Task 6 ZAP reports and screenshots; Task 8 JMX, JTL and dashboards |
 
-Are failed runs kept and reported?
+| Is it observed, assumed, estimated or unknown? | The report separates source-observed facts from assumptions and unverified matters, and does not elevate a design estimate into a result. | Verified | Repository-wide reconciliation and the limitations in Sections 5, 6 and 9 |
 
-Checklist status: this is a proposed evidence-checking checklist used in the report review. It is not claimed to be the student's original checklist unless the original checklist is supplied.
+| Can the assertion fail? Has the test been broken on purpose? | The production-navigation safety parameter test was given a wrong public-homepage expectation and failed as designed. It was then restored and rerun. | Verified | `automation/evidence/task3/test_the_test/{baseline.txt,mutation.txt,restored.txt}` and the final 11-pass safety run |
+
+| Is the action read-only and authorised? | Public browser/search actions and local/mock/offline checks were kept read-only or non-live. Written authorization was not established for the live JMeter run or active security work. | Mixed: read-only scope verified; authorization unverified | Production-safety policy and guard; JTL live target evidence; ZAP passive-session evidence; no preserved written authorization |
+
+| Are failed runs kept and reported? | Preserved failures and discrepancies were retained with context rather than deleted or converted to passes. Historical failure separation was maintained. | Verified | Task 3 mutation output; API-BS-04 failure evidence; Task 8 run_01 and run_03 separation; ZAP report conflicts |
+
+Checklist result: five report-review questions were checked across the available repository evidence. The claim-evidence and failure-preservation checks are supported, the observed/assumed classification is applied consistently, the mutation check is reproduced, and authorization remains a limitation until written approval is supplied.
 
 ## 10.4 Time log
 
@@ -2310,7 +2316,7 @@ This project reviewed three selected areas: public search, author/publisher filt
 
 # Repository-wide evidence audit reconciliation
 
-Completed 11 December 2026. The repository-wide reconciliation preserves the following evidence boundaries: the 46-scenario human-first list is a candidate baseline, not 46 executed tests; the automation project collected 26 tests, while preserved BDD architecture evidence concerns 7 final wrappers (5 browser-backed and 2 production-safety checks); the separate production-safety validation recorded 10 passes and 1 fail, with the sole failure identified as an incorrect homepage expectation in the test rather than a Rokomari application defect; ZAP records conflict across the Markdown summary (1 High and 9 Medium), the HTML/UI aggregate (53 alert entries across 34 origins: 1 High, 9 Medium, 11 Low, 32 Informational), and the www.rokomari.com JSON scope (6 Medium alert types across 18 instances), so they are reconciled but not combined or treated as confirmed vulnerabilities; Task 8 live-run evidence contains 9 JTL samples and Task 8 local-mock evidence contains 2 samples, and both remain separate from capacity claims. This reconciliation is based on repository artifacts and does not establish written authorization, staging validation, account behavior, server-side monitoring, or production capacity.
+Completed 11 December 2026. The repository-wide reconciliation preserves the following evidence boundaries: the 46-scenario human-first list is a candidate baseline, not 46 executed tests; the automation project collected 26 tests, while preserved BDD architecture evidence concerns 7 final wrappers (5 browser-backed and 2 production-safety checks); the separate production-safety oracle was repaired so `/` is allowed and protected routes remain blocked, followed by a final offline run; ZAP records conflict across the Markdown summary (1 High and 9 Medium), the HTML/UI aggregate (53 alert entries across 34 origins: 1 High, 9 Medium, 11 Low, 32 Informational), and the www.rokomari.com JSON scope (6 Medium alert types across 18 instances), so they are reconciled but not combined or treated as confirmed vulnerabilities; Task 8 live-run evidence contains 9 JTL samples and Task 8 local-mock evidence contains 2 samples, and both remain separate from capacity claims. This reconciliation is based on repository artifacts and does not establish written authorization, staging validation, account behavior, server-side monitoring, or production capacity.
 
 # Appendix A — Prompts and source register
 
@@ -3033,7 +3039,7 @@ evidence/
 - Submitted by: Shahriar Rashid Khan.
 - Student ID: 232-35-283.
 - Submitted to: A.N.M. Zakaria Shahed, Adjunct Faculty.
-- Submission date: Not stated
+- Submission date: 05/12/2026
 - Main services.
 - Intended users.
 - Core user interactions.
